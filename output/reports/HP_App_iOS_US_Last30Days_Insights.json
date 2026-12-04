@@ -1,435 +1,435 @@
 {
-  "generated_at": "2026-11-27T23:57:11.024095",
-  "total_reviews": 391,
+  "generated_at": "2026-12-04T23:01:35.369467",
+  "total_reviews": 355,
   "sentiment_summary": {
-    "neutral": 160,
-    "positive": 115,
-    "negative": 116
+    "negative": 117,
+    "neutral": 139,
+    "positive": 99
   },
   "rating_distribution": {
-    "1": 203,
-    "5": 129,
-    "3": 13,
-    "2": 40,
-    "4": 6
+    "1": 176,
+    "5": 116,
+    "3": 17,
+    "2": 39,
+    "4": 7
   },
   "categories": {
     "printing": {
       "name": "Print Quality & Functionality",
-      "mention_count": 261,
+      "mention_count": 228,
       "sentiment": {
-        "positive": 75,
-        "negative": 90,
-        "neutral": 96
+        "positive": 58,
+        "negative": 89,
+        "neutral": 81
       },
       "pm_focus": "Core value proposition, print reliability",
       "sample_reviews": [
         {
           "rating": 1,
-          "title": "Won’t print",
-          "snippet": "I upgraded the app and my printer is recognized in the app but nothing will print.",
+          "title": "HP DeskJet 2923 terrible",
+          "snippet": "I now understand why it was so inexpensive: the printer has difficulty feeding the paper. I am unable to print anything because the rollers are not pi",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "Printer disconnects and apps says print job sent",
+          "snippet": "Scan fails halfway but works fine after app restart\nPrint says sent to printer but printer intermittently skips prints",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "Takes forever to get the printer set up",
+          "snippet": "Got the hp Deskjet 2900, took 45 mins to get the printer set up and still it does not print the job. Sorry! It shd be plug and print out if the box.",
           "sentiment": "neutral"
         },
         {
-          "rating": 5,
-          "title": "Worth your money!",
-          "snippet": "Good quality, small fast printer!",
-          "sentiment": "positive"
+          "rating": 1,
+          "title": "HO print app sucks",
+          "snippet": "App still is clunky and only works at times or with certain items.  Example I just tried to scan and then send via email a scanned document. Well stil",
+          "sentiment": "neutral"
         },
         {
           "rating": 3,
-          "title": "Printer",
-          "snippet": "Printing quality isn’t the best",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 3,
-          "title": "Excellent quality, Froze twice",
-          "snippet": "The quality of the scans are excellent. The main problem I had was scanning multiple pages is the app froze midway through my scans I ended up having ",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 2,
-          "title": "When it works it’s good",
-          "snippet": "My printer seems to have its own mind and never wants to work when I need it to🥴",
-          "sentiment": "positive"
+          "title": "Old",
+          "snippet": "Would rather have my old printer with scan button than having to use an app on my phone.",
+          "sentiment": "neutral"
         }
       ]
     },
     "mobile_experience": {
       "name": "Mobile App Experience",
-      "mention_count": 192,
+      "mention_count": 178,
       "sentiment": {
-        "positive": 65,
-        "negative": 65,
-        "neutral": 62
+        "positive": 60,
+        "negative": 64,
+        "neutral": 54
       },
       "pm_focus": "App usability, user satisfaction",
       "sample_reviews": [
         {
           "rating": 1,
-          "title": "Won’t print",
-          "snippet": "I upgraded the app and my printer is recognized in the app but nothing will print.",
-          "sentiment": "neutral"
+          "title": "HP DeskJet 2923 terrible",
+          "snippet": "I now understand why it was so inexpensive: the printer has difficulty feeding the paper. I am unable to print anything because the rollers are not pi",
+          "sentiment": "negative"
         },
         {
           "rating": 1,
-          "title": "Continuous Marketing",
-          "snippet": "I unsubscribed from everything but I still get notifications to buy buy buy from HP. \n\nI turned off notifications but not happy that unsubscribed from",
-          "sentiment": "neutral"
+          "title": "Printer disconnects and apps says print job sent",
+          "snippet": "Scan fails halfway but works fine after app restart\nPrint says sent to printer but printer intermittently skips prints",
+          "sentiment": "negative"
         },
         {
           "rating": 5,
-          "title": "HP App",
-          "snippet": "This is the simplest app that I have ever used in my everyday life and my business as well. From simple emailing, billing, ant type of correspondence ",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 3,
-          "title": "Excellent quality, Froze twice",
-          "snippet": "The quality of the scans are excellent. The main problem I had was scanning multiple pages is the app froze midway through my scans I ended up having ",
+          "title": "Great Application",
+          "snippet": "Having this app on my iPhone and Mac has helped me a lot in school and work. What I like the most that I’m able to send fax through phone or computer.",
           "sentiment": "positive"
         },
         {
           "rating": 1,
-          "title": "Such a bad app",
-          "snippet": "Trying to use my computer to scan something is the most frustrating thing ever. Horrible app.",
-          "sentiment": "negative"
+          "title": "HO print app sucks",
+          "snippet": "App still is clunky and only works at times or with certain items.  Example I just tried to scan and then send via email a scanned document. Well stil",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 3,
+          "title": "Old",
+          "snippet": "Would rather have my old printer with scan button than having to use an app on my phone.",
+          "sentiment": "neutral"
         }
       ]
     },
     "value": {
       "name": "Value & Pricing",
-      "mention_count": 117,
+      "mention_count": 93,
       "sentiment": {
-        "positive": 19,
-        "negative": 45,
-        "neutral": 53
+        "positive": 16,
+        "negative": 40,
+        "neutral": 37
       },
       "pm_focus": "Monetization, value perception",
       "sample_reviews": [
         {
           "rating": 1,
-          "title": "Continuous Marketing",
-          "snippet": "I unsubscribed from everything but I still get notifications to buy buy buy from HP. \n\nI turned off notifications but not happy that unsubscribed from",
-          "sentiment": "neutral"
+          "title": "HP DeskJet 2923 terrible",
+          "snippet": "I now understand why it was so inexpensive: the printer has difficulty feeding the paper. I am unable to print anything because the rollers are not pi",
+          "sentiment": "negative"
         },
         {
-          "rating": 5,
-          "title": "Worth your money!",
-          "snippet": "Good quality, small fast printer!",
+          "rating": 1,
+          "title": "Printer",
+          "snippet": "The HP app and printer SUCK! If it runs out of ink in the middle of printing? Good luck trying to continue printing. I regret buying a HP is much!",
           "sentiment": "positive"
         },
         {
           "rating": 1,
-          "title": "Not worth it",
-          "snippet": "It’s slow and tries to use pop up ads that mess up the experience and use",
+          "title": "Works fine with your phone, not on your pc",
+          "snippet": "HP app blows. My phone finds my printer online, my laptop app doesn’t. 10/10 would recommend spending your money on a different company that actually ",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 2,
+          "title": "Always a problem",
+          "snippet": "I absolutely hate this printer. I leave it on, but it turns off after so long. That would be fine if it were in sleep mode, but no, the WiFi light sta",
           "sentiment": "negative"
         },
         {
           "rating": 5,
-          "title": "Amazing",
-          "snippet": "I got pretty cool logos for my room and projects",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 3,
-          "title": "Excellent quality, Froze twice",
-          "snippet": "The quality of the scans are excellent. The main problem I had was scanning multiple pages is the app froze midway through my scans I ended up having ",
+          "title": "BEST printing app",
+          "snippet": "They take care of everything for you. You never run out of anything and it’s so cheap. You can even get a printer and pay off monthly for cheap. This ",
           "sentiment": "positive"
         }
       ]
     },
     "features": {
       "name": "Feature Requests & Missing Features",
-      "mention_count": 89,
+      "mention_count": 80,
       "sentiment": {
-        "positive": 26,
-        "negative": 29,
-        "neutral": 34
+        "positive": 19,
+        "negative": 26,
+        "neutral": 35
       },
       "pm_focus": "Product roadmap, feature prioritization",
       "sample_reviews": [
         {
-          "rating": 2,
-          "title": "When it works it’s good",
-          "snippet": "My printer seems to have its own mind and never wants to work when I need it to🥴",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 5,
-          "title": "HP is good to me",
-          "snippet": "I’ve been using HP printer for over 10 years and it’s been everything I needed to take care of business from the home. Great service with paper and in",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 5,
-          "title": "Strong Support",
-          "snippet": "HP Laser Jet printer - I purchased this printer about 4 years ago, and HP has supported my use of this printer through its app.  I use this printer in",
+          "rating": 1,
+          "title": "HP DeskJet 2923 terrible",
+          "snippet": "I now understand why it was so inexpensive: the printer has difficulty feeding the paper. I am unable to print anything because the rollers are not pi",
           "sentiment": "negative"
         },
         {
-          "rating": 5,
-          "title": "Investing",
-          "snippet": "If you’re in school and need to print full pages to study it’s the best! I’m glad I have it around.",
-          "sentiment": "positive"
+          "rating": 2,
+          "title": "Okay",
+          "snippet": "The app is convenient for scanning and printing document, but I do not appreciate going through hoops just to see my print history and how many pages ",
+          "sentiment": "neutral"
         },
         {
           "rating": 1,
-          "title": "Worst Printer I’ve Ever Owned",
-          "snippet": "My HP printer is simply the worst I’ve ever owned. It rarely works when needed, requires reboots continuously, does not accept printing projects from ",
+          "title": "Forced to download app just to use printer",
+          "snippet": "I used to be able to print directly from my phone. Now I need to download the app",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "Works fine with your phone, not on your pc",
+          "snippet": "HP app blows. My phone finds my printer online, my laptop app doesn’t. 10/10 would recommend spending your money on a different company that actually ",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "Printing is always a struggle",
+          "snippet": "I have nothing but issues with the printer and I hate that I can’t print unless I have a monthly subscription. I definitely need to buy a new non HP p",
           "sentiment": "negative"
         }
       ]
     },
     "connectivity": {
       "name": "Connectivity & Setup",
-      "mention_count": 88,
+      "mention_count": 74,
       "sentiment": {
-        "positive": 17,
-        "negative": 35,
-        "neutral": 36
+        "positive": 14,
+        "negative": 37,
+        "neutral": 23
       },
       "pm_focus": "First-time user experience, connectivity reliability",
       "sample_reviews": [
         {
           "rating": 1,
-          "title": "Offline",
-          "snippet": "Will not connect to my WiFi after latest update. Repeat problem!",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 5,
-          "title": "Strong Support",
-          "snippet": "HP Laser Jet printer - I purchased this printer about 4 years ago, and HP has supported my use of this printer through its app.  I use this printer in",
+          "title": "Printer disconnects and apps says print job sent",
+          "snippet": "Scan fails halfway but works fine after app restart\nPrint says sent to printer but printer intermittently skips prints",
           "sentiment": "negative"
         },
         {
           "rating": 1,
-          "title": "So frustrating",
-          "snippet": "One of the most frustrating/backwards apps I have ever used. The only good thing about this app is that it can be handy to have the option to print fr",
+          "title": "Works fine with your phone, not on your pc",
+          "snippet": "HP app blows. My phone finds my printer online, my laptop app doesn’t. 10/10 would recommend spending your money on a different company that actually ",
           "sentiment": "neutral"
-        },
-        {
-          "rating": 5,
-          "title": "Easy",
-          "snippet": "Simple setup and ready to use.",
-          "sentiment": "positive"
         },
         {
           "rating": 2,
-          "title": "Fickle",
-          "snippet": "Better on Android devices, Apple connects every 4 tries",
-          "sentiment": "neutral"
+          "title": "Always a problem",
+          "snippet": "I absolutely hate this printer. I leave it on, but it turns off after so long. That would be fine if it were in sleep mode, but no, the WiFi light sta",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "iPhone rarely connects",
+          "snippet": "Every time ewe go to print from iPhone “air printer not found” unplug printer plug back in HP smart tank 6001 found .  FRUSTRATING",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 5,
+          "title": "DeskJet2900",
+          "snippet": "Easy setup. Much simpler than Canon (Pixma). Bargain price if you can find it on sale.",
+          "sentiment": "positive"
         }
       ]
     },
     "scanning": {
       "name": "Scanning Features",
-      "mention_count": 74,
+      "mention_count": 65,
       "sentiment": {
-        "positive": 28,
-        "negative": 20,
+        "positive": 21,
+        "negative": 18,
         "neutral": 26
       },
       "pm_focus": "Secondary feature adoption, scan workflow",
       "sample_reviews": [
         {
+          "rating": 1,
+          "title": "Printer disconnects and apps says print job sent",
+          "snippet": "Scan fails halfway but works fine after app restart\nPrint says sent to printer but printer intermittently skips prints",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "HO print app sucks",
+          "snippet": "App still is clunky and only works at times or with certain items.  Example I just tried to scan and then send via email a scanned document. Well stil",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 3,
+          "title": "Old",
+          "snippet": "Would rather have my old printer with scan button than having to use an app on my phone.",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 2,
+          "title": "Okay",
+          "snippet": "The app is convenient for scanning and printing document, but I do not appreciate going through hoops just to see my print history and how many pages ",
+          "sentiment": "neutral"
+        },
+        {
           "rating": 5,
-          "title": "Worth your money!",
-          "snippet": "Good quality, small fast printer!",
+          "title": "Easy and convenient",
+          "snippet": "I really love how easy is printing documents from both my phone and laptop. It makes easy to print scanned documents doing everything really quick fro",
           "sentiment": "positive"
-        },
-        {
-          "rating": 3,
-          "title": "Printer",
-          "snippet": "Printing quality isn’t the best",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 3,
-          "title": "Excellent quality, Froze twice",
-          "snippet": "The quality of the scans are excellent. The main problem I had was scanning multiple pages is the app froze midway through my scans I ended up having ",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 1,
-          "title": "Such a bad app",
-          "snippet": "Trying to use my computer to scan something is the most frustrating thing ever. Horrible app.",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 1,
-          "title": "Worst printer ever",
-          "snippet": "Constant scanning issues. They replaced it once already.",
-          "sentiment": "negative"
         }
       ]
     },
     "support": {
       "name": "Customer Support & Help",
-      "mention_count": 63,
+      "mention_count": 58,
       "sentiment": {
-        "positive": 12,
-        "negative": 26,
-        "neutral": 25
+        "positive": 11,
+        "negative": 24,
+        "neutral": 23
       },
       "pm_focus": "Support deflection, self-service success",
       "sample_reviews": [
         {
-          "rating": 3,
-          "title": "Excellent quality, Froze twice",
-          "snippet": "The quality of the scans are excellent. The main problem I had was scanning multiple pages is the app froze midway through my scans I ended up having ",
+          "rating": 5,
+          "title": "Great Application",
+          "snippet": "Having this app on my iPhone and Mac has helped me a lot in school and work. What I like the most that I’m able to send fax through phone or computer.",
           "sentiment": "positive"
         },
         {
           "rating": 1,
-          "title": "horrible",
-          "snippet": "my printer has a scanner i cannot use it because i have TO set it up in ADVANCED settings but the app does not have advanced settings. ZERO support",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 5,
-          "title": "Strong Support",
-          "snippet": "HP Laser Jet printer - I purchased this printer about 4 years ago, and HP has supported my use of this printer through its app.  I use this printer in",
-          "sentiment": "negative"
+          "title": "Don’t like",
+          "snippet": "Yes, I miss the good old days when I could fix something myself. The customer service is so lacking that it takes forever to get somebody on the phone",
+          "sentiment": "positive"
         },
         {
           "rating": 1,
-          "title": "Printer",
-          "snippet": "I’m have been trying to contact my printer for over an hour \nUnable to contact anyone for assistance",
+          "title": "New internet service",
+          "snippet": "Please help me",
           "sentiment": "neutral"
         },
         {
-          "rating": 5,
-          "title": "Huge help",
-          "snippet": "Camera scan app works on the go and the app is just a huge help in general, love it.",
-          "sentiment": "positive"
+          "rating": 3,
+          "title": "Windows App ZERO STAR",
+          "snippet": "I like the phone App but the Windows App giving me lots of trouble & both printers keep getting disconnected from WiFi and I have to keep calling them",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 2,
+          "title": "HP Printer - Difficult to navigate and troubleshoo",
+          "snippet": "I find the HP Printer and associated app difficult to navigate and even more difficult to troubleshoot.",
+          "sentiment": "negative"
         }
       ]
     },
     "reliability": {
       "name": "App Reliability & Stability",
-      "mention_count": 54,
+      "mention_count": 50,
       "sentiment": {
-        "positive": 2,
-        "negative": 41,
-        "neutral": 11
+        "positive": 0,
+        "negative": 42,
+        "neutral": 8
       },
       "pm_focus": "Technical debt, app stability metrics",
       "sample_reviews": [
         {
           "rating": 1,
-          "title": "Not worth it",
-          "snippet": "It’s slow and tries to use pop up ads that mess up the experience and use",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 5,
-          "title": "Strong Support",
-          "snippet": "HP Laser Jet printer - I purchased this printer about 4 years ago, and HP has supported my use of this printer through its app.  I use this printer in",
+          "title": "Printer disconnects and apps says print job sent",
+          "snippet": "Scan fails halfway but works fine after app restart\nPrint says sent to printer but printer intermittently skips prints",
           "sentiment": "negative"
         },
         {
           "rating": 1,
-          "title": "Dumb updates",
-          "snippet": "Ever since HP undated their app and discontinued web services..it now requires every paper tray(including the photo tray) to have paper in it. Otherwi",
+          "title": "Not working",
+          "snippet": "It’s not working efficiently",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "Slow in printing",
+          "snippet": "The printer is slow in printing.",
           "sentiment": "negative"
         },
         {
           "rating": 2,
-          "title": "Not a fan",
-          "snippet": "Printer is not only very slow but will often disconnect from wifi and the app. It just randomly stops working.",
+          "title": "App Works Poorly on Windows 11 Computer",
+          "snippet": "I had an app that worked great then you guys pushed out a new update that is slow and takes multiple trys to load. What ever you did just undo it !!!",
           "sentiment": "negative"
         },
         {
-          "rating": 1,
-          "title": "Terrible",
-          "snippet": "Unable to add a printer. Good luck. Spent an hour and couldn’t figure out how to change WiFi network.",
-          "sentiment": "neutral"
-        }
-      ]
-    },
-    "uncategorized": {
-      "name": "uncategorized",
-      "mention_count": 45,
-      "sentiment": {
-        "positive": 12,
-        "negative": 3,
-        "neutral": 30
-      },
-      "pm_focus": "",
-      "sample_reviews": [
-        {
-          "rating": 1,
-          "title": "SUCKS!",
-          "snippet": "It SUCKS! It doesn’t WORK!",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "Junk",
-          "snippet": "The 2900 is a piece of junk!",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 5,
-          "title": "Nass",
-          "snippet": "C’est tres genial",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 5,
-          "title": "👍💖🐰🦄💯💖👍",
-          "snippet": "🔥🫶💖🐰🦄💖💯🫶🔥",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 5,
-          "title": "Top",
-          "snippet": "Excelente I love HP",
-          "sentiment": "positive"
+          "rating": 2,
+          "title": "So exasperating",
+          "snippet": "Again and again my printer fails to print unless it’s directly connected to my desktop via printer cable.",
+          "sentiment": "negative"
         }
       ]
     },
     "updates": {
       "name": "Updates & Compatibility",
-      "mention_count": 40,
+      "mention_count": 38,
       "sentiment": {
-        "positive": 3,
-        "negative": 20,
-        "neutral": 17
+        "positive": 4,
+        "negative": 19,
+        "neutral": 15
       },
       "pm_focus": "Release management, OS compatibility",
       "sample_reviews": [
         {
-          "rating": 1,
-          "title": "Won’t print",
-          "snippet": "I upgraded the app and my printer is recognized in the app but nothing will print.",
-          "sentiment": "neutral"
+          "rating": 5,
+          "title": "Great Application",
+          "snippet": "Having this app on my iPhone and Mac has helped me a lot in school and work. What I like the most that I’m able to send fax through phone or computer.",
+          "sentiment": "positive"
         },
         {
           "rating": 1,
-          "title": "Offline",
-          "snippet": "Will not connect to my WiFi after latest update. Repeat problem!",
-          "sentiment": "neutral"
+          "title": "iPhone rarely connects",
+          "snippet": "Every time ewe go to print from iPhone “air printer not found” unplug printer plug back in HP smart tank 6001 found .  FRUSTRATING",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 2,
+          "title": "App Works Poorly on Windows 11 Computer",
+          "snippet": "I had an app that worked great then you guys pushed out a new update that is slow and takes multiple trys to load. What ever you did just undo it !!!",
+          "sentiment": "negative"
         },
         {
           "rating": 1,
-          "title": "horrible",
-          "snippet": "my printer has a scanner i cannot use it because i have TO set it up in ADVANCED settings but the app does not have advanced settings. ZERO support",
+          "title": "Beaucoup de difficulté",
+          "snippet": "J’ai beaucoup de difficulté à faire fonctionner, l’application la transmission à mon imprimante de ma tablette, iPad est difficile, et je ne suis pas ",
           "sentiment": "negative"
         },
         {
           "rating": 5,
-          "title": "Strong Support",
-          "snippet": "HP Laser Jet printer - I purchased this printer about 4 years ago, and HP has supported my use of this printer through its app.  I use this printer in",
-          "sentiment": "negative"
+          "title": "Super Easy and User-Friendly!",
+          "snippet": "Downloading, setting up, and using the HP app was incredibly easy! I was able to connect to my HP ENVY Photo 7155 printer, scan a multipage document, ",
+          "sentiment": "positive"
+        }
+      ]
+    },
+    "uncategorized": {
+      "name": "uncategorized",
+      "mention_count": 38,
+      "sentiment": {
+        "positive": 10,
+        "negative": 3,
+        "neutral": 25
+      },
+      "pm_focus": "",
+      "sample_reviews": [
+        {
+          "rating": 5,
+          "title": "Very fast",
+          "snippet": "Thanks",
+          "sentiment": "positive"
         },
         {
           "rating": 1,
-          "title": "Way too complicated to print!!!!",
-          "snippet": "I used to click print, maybe have to choose the printer and it would print. Now there’s way too many more buttons and you just about need IT support j",
+          "title": "Sucks",
+          "snippet": "Sucks",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 5,
+          "title": "Excelente",
+          "snippet": "5",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 5,
+          "title": "Genial",
+          "snippet": "Muy satisfecho excelente",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "Does not work",
+          "snippet": "Awful",
           "sentiment": "negative"
         }
       ]

@@ -1,8 +1,8 @@
 # HP_App_iOS_US_Last30Days - Customer Insights Report
 
-**Generated:** 2026-11-27 23:57
+**Generated:** 2026-12-04 23:01
 **Source:** HP_App_iOS_US_Last30Days.json
-**Total Reviews:** 391
+**Total Reviews:** 355
 
 ---
 
@@ -11,7 +11,7 @@
 | Metric | Value |
 |--------|-------|
 | Current Store Rating | **4.73** / 5.0 |
-| Total Ratings | 4,279,415 |
+| Total Ratings | 4,286,462 |
 | Current Version Rating | 4.73 |
 
 ### 30-Day Rating Trend
@@ -30,12 +30,12 @@
 
 | Metric | Value |
 |--------|-------|
-| Total Reviews | 391 |
-| Average Rating (from reviews) | 2.53 / 5.0 |
-| Positive Sentiment | 29.4% |
-| Negative Sentiment | 29.7% |
-| 1-Star Reviews | 203 (51.9%) |
-| 5-Star Reviews | 129 (33.0%) |
+| Total Reviews | 355 |
+| Average Rating (from reviews) | 2.57 / 5.0 |
+| Positive Sentiment | 27.9% |
+| Negative Sentiment | 33.0% |
+| 1-Star Reviews | 176 (49.6%) |
+| 5-Star Reviews | 116 (32.7%) |
 
 ---
 
@@ -43,11 +43,11 @@
 
 | Stars | Count | Percentage |
 |-------|-------|------------|
-| 5 | 129 | 33.0% |
-| 4 | 6 | 1.5% |
-| 3 | 13 | 3.3% |
-| 2 | 40 | 10.2% |
-| 1 | 203 | 51.9% |
+| 5 | 116 | 32.7% |
+| 4 | 7 | 2.0% |
+| 3 | 17 | 4.8% |
+| 2 | 39 | 11.0% |
+| 1 | 176 | 49.6% |
 
 ---
 
@@ -55,24 +55,26 @@
 
 | Rank | Category | Mentions | % of Reviews |
 |------|----------|----------|--------------|
-| 1 | Print Quality & Functionality | 261 | 66.8% |
-| 2 | Mobile App Experience | 192 | 49.1% |
-| 3 | Value & Pricing | 117 | 29.9% |
-| 4 | Feature Requests & Missing Features | 89 | 22.8% |
-| 5 | Connectivity & Setup | 88 | 22.5% |
-| 6 | Scanning Features | 74 | 18.9% |
-| 7 | Customer Support & Help | 63 | 16.1% |
-| 8 | App Reliability & Stability | 54 | 13.8% |
-| 9 | Other | 45 | 11.5% |
-| 10 | Updates & Compatibility | 40 | 10.2% |
+| 1 | Print Quality & Functionality | 228 | 64.2% |
+| 2 | Mobile App Experience | 178 | 50.1% |
+| 3 | Value & Pricing | 93 | 26.2% |
+| 4 | Feature Requests & Missing Features | 80 | 22.5% |
+| 5 | Connectivity & Setup | 74 | 20.8% |
+| 6 | Scanning Features | 65 | 18.3% |
+| 7 | Customer Support & Help | 58 | 16.3% |
+| 8 | App Reliability & Stability | 50 | 14.1% |
+| 9 | Updates & Compatibility | 38 | 10.7% |
+| 10 | Other | 38 | 10.7% |
 
 ---
 
 ## Critical Pain Points
 
-- **Customer Support & Help**: 41% negative sentiment (63 mentions)
-- **App Reliability & Stability**: 76% negative sentiment (54 mentions)
-- **Updates & Compatibility**: 50% negative sentiment (40 mentions)
+- **Value & Pricing**: 43% negative sentiment (93 mentions)
+- **Connectivity & Setup**: 50% negative sentiment (74 mentions)
+- **Customer Support & Help**: 41% negative sentiment (58 mentions)
+- **App Reliability & Stability**: 84% negative sentiment (50 mentions)
+- **Updates & Compatibility**: 50% negative sentiment (38 mentions)
 
 ---
 

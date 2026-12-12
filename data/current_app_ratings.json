@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-04",
-  "timestamp": "2026-12-04T22:59:27.558552",
+  "date": "2026-12-12",
+  "timestamp": "2026-12-12T08:01:17.055298",
   "ios": {
     "us": {
-      "rating": 4.72986,
-      "rating_count": 4286462,
-      "current_version_rating": 4.72986,
-      "current_version_rating_count": 4286462,
+      "rating": 4.72946,
+      "rating_count": 4295198,
+      "current_version_rating": 4.72946,
+      "current_version_rating_count": 4295198,
       "version": "26.5.0",
       "app_name": "HP",
       "histogram": [
-        154804,
-        35423,
-        84432,
-        280281,
-        3797379
+        155513,
+        35508,
+        84671,
+        280810,
+        3804549
       ],
-      "histogram_total": 4352319,
-      "histogram_source": "Apple storefront API (fetched 2026-12-04)"
+      "histogram_total": 4361051,
+      "histogram_source": "Apple storefront API (fetched 2026-12-12)"
     }
   },
   "android": {
     "us": {
-      "rating": 4.1752834,
-      "rating_count": 949304,
+      "rating": 4.1802573,
+      "rating_count": 951116,
       "installs": "100,000,000+",
-      "reviews_count": 36264,
+      "reviews_count": 36298,
       "histogram": [
-        148395,
-        20979,
-        26817,
-        72735,
-        680364
+        148231,
+        20165,
+        26924,
+        72379,
+        683403
       ]
     }
   }

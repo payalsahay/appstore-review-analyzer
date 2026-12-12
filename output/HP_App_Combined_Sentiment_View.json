@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:01:35.620050",
+  "generated_at": "2026-12-12T08:01:44.052934",
   "platforms": [
     "iOS App Store",
     "Google Play"
@@ -10,16 +10,16 @@
       "app_name": "HP Smart",
       "app_id": "469284907",
       "platform": "iOS App Store",
-      "overall_rating": 4.72986,
-      "total_ratings": 4352319,
+      "overall_rating": 4.72946,
+      "total_ratings": 4361051,
       "version": "26.5.0",
       "developer": "HP Inc.",
       "histogram": [
-        154804,
-        35423,
-        84432,
-        280281,
-        3797379
+        155513,
+        35508,
+        84671,
+        280810,
+        3804549
       ],
       "histogram_pct": [
         3.6,
@@ -28,47 +28,47 @@
         6.4,
         87.2
       ],
-      "histogram_source": "Apple storefront API (fetched 2026-12-04)"
+      "histogram_source": "Apple storefront API (fetched 2026-12-12)"
     },
     "android": {
       "app_name": "HP Smart",
       "app_id": "com.hp.printercontrol",
       "platform": "Google Play",
-      "overall_rating": 4.1752834,
-      "total_ratings": 949304,
-      "total_reviews": 36264,
+      "overall_rating": 4.1802573,
+      "total_ratings": 951116,
+      "total_reviews": 36298,
       "installs": "100,000,000+",
       "developer": "HP Inc.",
       "histogram": [
-        148395,
-        20979,
-        26817,
-        72735,
-        680364
+        148231,
+        20165,
+        26924,
+        72379,
+        683403
       ],
       "histogram_pct": [
         15.6,
-        2.2,
+        2.1,
         2.8,
-        7.7,
-        71.7
+        7.6,
+        71.9
       ]
     },
     "combined": {
       "overall_rating": 4.63,
-      "total_ratings": 5301623,
+      "total_ratings": 5312167,
       "histogram": [
-        303199,
-        56402,
-        111249,
-        353016,
-        4477743
+        303744,
+        55673,
+        111595,
+        353189,
+        4487952
       ],
       "histogram_pct": [
         5.7,
-        1.1,
+        1.0,
         2.1,
-        6.7,
+        6.6,
         84.5
       ],
       "positive_pct": 91.1,
@@ -112,205 +112,205 @@
     "android": {
       "platform": "Google Play",
       "country": "US",
-      "total_reviews": 287,
-      "average_rating": 2.47,
+      "total_reviews": 293,
+      "average_rating": 2.43,
       "histogram": [
-        160,
-        20,
-        7,
-        11,
-        89
+        162,
+        25,
+        8,
+        15,
+        83
       ],
       "histogram_pct": [
-        55.7,
-        7.0,
-        2.4,
-        3.8,
-        31.0
+        55.3,
+        8.5,
+        2.7,
+        5.1,
+        28.3
       ],
-      "positive_pct": 34.8,
-      "negative_pct": 62.7,
+      "positive_pct": 33.4,
+      "negative_pct": 63.8,
       "date_range": {
-        "from": "2026-11-05",
-        "to": "2026-12-03"
+        "from": "2026-11-12",
+        "to": "2026-12-10"
       },
       "rating_counts": {
-        "1": 160,
-        "2": 20,
-        "3": 7,
-        "4": 11,
-        "5": 89
+        "1": 162,
+        "2": 25,
+        "3": 8,
+        "4": 15,
+        "5": 83
       }
     },
     "combined": {
-      "total_reviews": 642,
-      "average_rating": 2.53,
+      "total_reviews": 648,
+      "average_rating": 2.51,
       "histogram": [
-        336,
-        59,
-        24,
-        18,
-        205
+        338,
+        64,
+        25,
+        22,
+        199
       ],
       "histogram_pct": [
-        52.3,
-        9.2,
-        3.7,
-        2.8,
-        31.9
+        52.2,
+        9.9,
+        3.9,
+        3.4,
+        30.7
       ],
-      "positive_pct": 34.7,
-      "negative_pct": 61.5,
+      "positive_pct": 34.1,
+      "negative_pct": 62.0,
       "rating_counts": {
-        "1": 336,
-        "2": 59,
-        "3": 24,
-        "4": 18,
-        "5": 205
+        "1": 338,
+        "2": 64,
+        "3": 25,
+        "4": 22,
+        "5": 199
       },
       "sentiment": {
-        "positive": 185,
-        "neutral": 251,
-        "negative": 206,
-        "positive_pct": 28.8,
-        "neutral_pct": 39.1,
-        "negative_pct": 32.1
+        "positive": 189,
+        "neutral": 254,
+        "negative": 205,
+        "positive_pct": 29.2,
+        "neutral_pct": 39.2,
+        "negative_pct": 31.6
       }
     }
   },
   "analysis": {
-    "generated_at": "2026-12-04T23:01:35.620050",
+    "generated_at": "2026-12-12T08:01:44.052934",
     "comparison_period": "Last 30 Days vs All-Time",
     "rating_comparison": {
       "all_time_rating": 4.63,
-      "recent_rating": 2.53,
-      "delta": -2.1,
+      "recent_rating": 2.51,
+      "delta": -2.12,
       "trend": "declining",
-      "ios_all_time": 4.72986,
+      "ios_all_time": 4.72946,
       "ios_recent": 2.57,
       "ios_delta": -2.16,
-      "android_all_time": 4.1752834,
-      "android_recent": 2.47,
-      "android_delta": -1.71
+      "android_all_time": 4.1802573,
+      "android_recent": 2.43,
+      "android_delta": -1.75
     },
     "distribution_comparison": {
       "5_star": {
         "all_time": 84.5,
-        "recent": 31.9,
-        "delta": -52.6
+        "recent": 30.7,
+        "delta": -53.8
       },
       "4_star": {
-        "all_time": 6.7,
-        "recent": 2.8,
-        "delta": -3.9
+        "all_time": 6.6,
+        "recent": 3.4,
+        "delta": -3.2
       },
       "3_star": {
         "all_time": 2.1,
-        "recent": 3.7,
-        "delta": 1.6
+        "recent": 3.9,
+        "delta": 1.8
       },
       "2_star": {
-        "all_time": 1.1,
-        "recent": 9.2,
-        "delta": 8.1
+        "all_time": 1.0,
+        "recent": 9.9,
+        "delta": 8.9
       },
       "1_star": {
         "all_time": 5.7,
-        "recent": 52.3,
-        "delta": 46.6
+        "recent": 52.2,
+        "delta": 46.5
       }
     },
     "sentiment_summary": {
       "all_time_positive_pct": 91.1,
       "all_time_negative_pct": 6.8,
-      "recent_positive_pct": 34.7,
-      "recent_negative_pct": 61.5,
-      "positive_delta": -56.4,
-      "negative_delta": 54.7
+      "recent_positive_pct": 34.1,
+      "recent_negative_pct": 62.0,
+      "positive_delta": -57.0,
+      "negative_delta": 55.2
     },
     "engagement": {
-      "ios_total_ratings": 4352319,
-      "android_total_ratings": 949304,
-      "android_total_reviews": 36264
+      "ios_total_ratings": 4361051,
+      "android_total_ratings": 951116,
+      "android_total_reviews": 36298
     },
     "top_issue_categories": [
       {
         "rank": 1,
         "name": "Print Quality & Functionality",
-        "mentions": 343,
-        "pct_of_reviews": 53.4,
-        "positive": 88,
-        "negative": 129
+        "mentions": 356,
+        "pct_of_reviews": 54.9,
+        "positive": 89,
+        "negative": 134
       },
       {
         "rank": 2,
         "name": "Mobile App Experience",
-        "mentions": 292,
-        "pct_of_reviews": 45.5,
+        "mentions": 302,
+        "pct_of_reviews": 46.6,
         "positive": 92,
-        "negative": 112
+        "negative": 113
       },
       {
         "rank": 3,
         "name": "Value & Pricing",
-        "mentions": 153,
-        "pct_of_reviews": 23.8,
-        "positive": 29,
-        "negative": 62
+        "mentions": 151,
+        "pct_of_reviews": 23.3,
+        "positive": 31,
+        "negative": 58
       },
       {
         "rank": 4,
         "name": "Connectivity & Setup",
-        "mentions": 124,
-        "pct_of_reviews": 19.3,
+        "mentions": 130,
+        "pct_of_reviews": 20.1,
         "positive": 23,
-        "negative": 53
+        "negative": 57
       },
       {
         "rank": 5,
         "name": "Feature Requests & Missing Features",
-        "mentions": 123,
-        "pct_of_reviews": 19.2,
+        "mentions": 124,
+        "pct_of_reviews": 19.1,
         "positive": 29,
-        "negative": 39
+        "negative": 35
       },
       {
         "rank": 6,
         "name": "App Reliability & Stability",
-        "mentions": 91,
-        "pct_of_reviews": 14.2,
-        "positive": 2,
+        "mentions": 90,
+        "pct_of_reviews": 13.9,
+        "positive": 1,
         "negative": 76
       },
       {
         "rank": 7,
         "name": "Scanning Features",
         "mentions": 89,
-        "pct_of_reviews": 13.9,
-        "positive": 30,
-        "negative": 26
+        "pct_of_reviews": 13.7,
+        "positive": 31,
+        "negative": 24
       },
       {
         "rank": 8,
         "name": "Customer Support & Help",
-        "mentions": 78,
-        "pct_of_reviews": 12.1,
-        "positive": 17,
-        "negative": 32
+        "mentions": 80,
+        "pct_of_reviews": 12.3,
+        "positive": 19,
+        "negative": 30
       },
       {
         "rank": 9,
         "name": "Updates & Compatibility",
-        "mentions": 55,
-        "pct_of_reviews": 8.6,
-        "positive": 6,
-        "negative": 28
+        "mentions": 60,
+        "pct_of_reviews": 9.3,
+        "positive": 9,
+        "negative": 25
       }
     ],
     "trend": {
       "status": "critical_decline",
       "icon": "🔴",
-      "message": "Recent reviews 2.10 stars LOWER than all-time combined average - Critical attention needed across both platforms"
+      "message": "Recent reviews 2.12 stars LOWER than all-time combined average - Critical attention needed across both platforms"
     }
   }
 }

@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-04T23:01:35.562215",
-  "total_reviews": 642,
+  "generated_at": "2026-12-12T08:01:43.984418",
+  "total_reviews": 648,
   "sentiment_summary": {
-    "negative": 206,
-    "neutral": 251,
-    "positive": 185
+    "negative": 205,
+    "neutral": 254,
+    "positive": 189
   },
   "rating_distribution": {
-    "1": 336,
-    "5": 205,
-    "3": 24,
-    "2": 59,
-    "4": 18
+    "1": 338,
+    "5": 199,
+    "3": 25,
+    "2": 64,
+    "4": 22
   },
   "categories": {
     "printing": {
       "name": "Print Quality & Functionality",
-      "mention_count": 343,
+      "mention_count": 356,
       "sentiment": {
-        "positive": 88,
-        "negative": 129,
-        "neutral": 126
+        "positive": 89,
+        "negative": 134,
+        "neutral": 133
       },
       "pm_focus": "Core value proposition, print reliability",
       "sample_reviews": [
@@ -58,11 +58,11 @@
     },
     "mobile_experience": {
       "name": "Mobile App Experience",
-      "mention_count": 292,
+      "mention_count": 302,
       "sentiment": {
         "positive": 92,
-        "negative": 112,
-        "neutral": 88
+        "negative": 113,
+        "neutral": 97
       },
       "pm_focus": "App usability, user satisfaction",
       "sample_reviews": [
@@ -100,10 +100,10 @@
     },
     "value": {
       "name": "Value & Pricing",
-      "mention_count": 153,
+      "mention_count": 151,
       "sentiment": {
-        "positive": 29,
-        "negative": 62,
+        "positive": 31,
+        "negative": 58,
         "neutral": 62
       },
       "pm_focus": "Monetization, value perception",
@@ -142,11 +142,11 @@
     },
     "connectivity": {
       "name": "Connectivity & Setup",
-      "mention_count": 124,
+      "mention_count": 130,
       "sentiment": {
         "positive": 23,
-        "negative": 53,
-        "neutral": 48
+        "negative": 57,
+        "neutral": 50
       },
       "pm_focus": "First-time user experience, connectivity reliability",
       "sample_reviews": [
@@ -184,11 +184,11 @@
     },
     "features": {
       "name": "Feature Requests & Missing Features",
-      "mention_count": 123,
+      "mention_count": 124,
       "sentiment": {
         "positive": 29,
-        "negative": 39,
-        "neutral": 55
+        "negative": 35,
+        "neutral": 60
       },
       "pm_focus": "Product roadmap, feature prioritization",
       "sample_reviews": [
@@ -226,11 +226,11 @@
     },
     "uncategorized": {
       "name": "uncategorized",
-      "mention_count": 110,
+      "mention_count": 101,
       "sentiment": {
-        "positive": 43,
-        "negative": 17,
-        "neutral": 50
+        "positive": 46,
+        "negative": 14,
+        "neutral": 41
       },
       "pm_focus": "",
       "sample_reviews": [
@@ -268,9 +268,9 @@
     },
     "reliability": {
       "name": "App Reliability & Stability",
-      "mention_count": 91,
+      "mention_count": 90,
       "sentiment": {
-        "positive": 2,
+        "positive": 1,
         "negative": 76,
         "neutral": 13
       },
@@ -312,9 +312,9 @@
       "name": "Scanning Features",
       "mention_count": 89,
       "sentiment": {
-        "positive": 30,
-        "negative": 26,
-        "neutral": 33
+        "positive": 31,
+        "negative": 24,
+        "neutral": 34
       },
       "pm_focus": "Secondary feature adoption, scan workflow",
       "sample_reviews": [
@@ -352,11 +352,11 @@
     },
     "support": {
       "name": "Customer Support & Help",
-      "mention_count": 78,
+      "mention_count": 80,
       "sentiment": {
-        "positive": 17,
-        "negative": 32,
-        "neutral": 29
+        "positive": 19,
+        "negative": 30,
+        "neutral": 31
       },
       "pm_focus": "Support deflection, self-service success",
       "sample_reviews": [
@@ -394,11 +394,11 @@
     },
     "updates": {
       "name": "Updates & Compatibility",
-      "mention_count": 55,
+      "mention_count": 60,
       "sentiment": {
-        "positive": 6,
-        "negative": 28,
-        "neutral": 21
+        "positive": 9,
+        "negative": 25,
+        "neutral": 26
       },
       "pm_focus": "Release management, OS compatibility",
       "sample_reviews": [

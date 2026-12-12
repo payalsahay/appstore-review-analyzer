@@ -1,6 +1,6 @@
 # HP_App_iOS_US_Last30Days - Customer Insights Report
 
-**Generated:** 2026-12-04 23:01
+**Generated:** 2026-12-12 08:01
 **Source:** HP_App_iOS_US_Last30Days.json
 **Total Reviews:** 355
 
@@ -11,7 +11,7 @@
 | Metric | Value |
 |--------|-------|
 | Current Store Rating | **4.73** / 5.0 |
-| Total Ratings | 4,286,462 |
+| Total Ratings | 4,295,198 |
 | Current Version Rating | 4.73 |
 
 ### 30-Day Rating Trend

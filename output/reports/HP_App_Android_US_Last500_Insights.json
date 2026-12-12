@@ -1,124 +1,130 @@
 {
-  "generated_at": "2026-12-04T23:01:35.537934",
+  "generated_at": "2026-12-12T08:01:43.955048",
   "total_reviews": 500,
   "sentiment_summary": {
-    "neutral": 192,
-    "negative": 150,
-    "positive": 158
+    "negative": 155,
+    "neutral": 189,
+    "positive": 156
   },
   "rating_distribution": {
-    "1": 278,
-    "5": 147,
-    "4": 19,
-    "2": 31,
-    "3": 25
+    "1": 277,
+    "4": 24,
+    "5": 146,
+    "2": 33,
+    "3": 20
   },
   "categories": {
     "printing": {
       "name": "Print Quality & Functionality",
-      "mention_count": 211,
+      "mention_count": 218,
       "sentiment": {
-        "positive": 52,
-        "negative": 74,
-        "neutral": 85
+        "positive": 50,
+        "negative": 80,
+        "neutral": 88
       },
       "pm_focus": "Core value proposition, print reliability",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "I just can't get the app to connect with the printer, same router and wifi, no reason, does it now and again. drives me nuts",
+          "snippet": "the fact that I have to have an app with an account to use my printer is wrong.....and stupid. buy a printer that you can use without an app.",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "INK SCAM ALERT!prntz 5 wasted set up pages - low income & I may need to set it up 5Xsin one day for someone with 5 devices and printing constantly thi",
-          "sentiment": "negative"
+          "snippet": "Will not connect to device. I hate this app with every fiber of my body. Could not be more disappointed with what should be a simple to function app. ",
+          "sentiment": "neutral"
         },
         {
           "rating": 5,
           "title": "",
-          "snippet": "5 Star Worthy!! HP serves all of your needs. Better prices than your department stores. Easy to understand directions and the web site and app are Use",
+          "snippet": "hp 6001 printer is excellent! my ink tanks are still half full and that is after 2 years of printing more than the average household. A set of bottles",
           "sentiment": "positive"
         },
         {
-          "rating": 1,
+          "rating": 2,
           "title": "",
-          "snippet": "Dissappointed with my hp deskjet 2800e series printer.Do not get this prineter",
-          "sentiment": "neutral"
+          "snippet": "poor connection. App continually tells me the printer isn't connected, despite the WiFi icon being lit. takes ages to get a connection that works, des",
+          "sentiment": "negative"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "150 megabytes cannot connect my printer",
-          "sentiment": "neutral"
+          "snippet": "slow and using all my ink, print random HP. not only that I can't just connect to pc, everything about it is a 20 step program with it.",
+          "sentiment": "negative"
         }
       ]
     },
     "mobile_experience": {
       "name": "Mobile App Experience",
-      "mention_count": 202,
+      "mention_count": 214,
       "sentiment": {
-        "positive": 62,
-        "negative": 80,
-        "neutral": 60
+        "positive": 63,
+        "negative": 83,
+        "neutral": 68
       },
       "pm_focus": "App usability, user satisfaction",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "I just can't get the app to connect with the printer, same router and wifi, no reason, does it now and again. drives me nuts",
+          "snippet": "the fact that I have to have an app with an account to use my printer is wrong.....and stupid. buy a printer that you can use without an app.",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "INK SCAM ALERT!prntz 5 wasted set up pages - low income & I may need to set it up 5Xsin one day for someone with 5 devices and printing constantly thi",
-          "sentiment": "negative"
+          "snippet": "Will not connect to device. I hate this app with every fiber of my body. Could not be more disappointed with what should be a simple to function app. ",
+          "sentiment": "neutral"
         },
         {
-          "rating": 5,
+          "rating": 4,
           "title": "",
-          "snippet": "5 Star Worthy!! HP serves all of your needs. Better prices than your department stores. Easy to understand directions and the web site and app are Use",
+          "snippet": "the app is okay",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 4,
+          "title": "",
+          "snippet": "It would be good to have cross lines on the scan screen to make sure the mobile phone is in a correct/flat position",
           "sentiment": "positive"
         },
         {
-          "rating": 1,
+          "rating": 2,
           "title": "",
-          "snippet": "Ruim demais, manda imprimir os arquivos e dá erro, ao invés de ficar na fila, e não tem opção de tentar novamente. Também não tem opção de imprimir ar",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "Dissappointed with my hp deskjet 2800e series printer.Do not get this prineter",
-          "sentiment": "neutral"
+          "snippet": "poor connection. App continually tells me the printer isn't connected, despite the WiFi icon being lit. takes ages to get a connection that works, des",
+          "sentiment": "negative"
         }
       ]
     },
     "uncategorized": {
       "name": "uncategorized",
-      "mention_count": 123,
+      "mention_count": 112,
       "sentiment": {
-        "positive": 59,
-        "negative": 20,
-        "neutral": 44
+        "positive": 60,
+        "negative": 18,
+        "neutral": 34
       },
       "pm_focus": "",
       "sample_reviews": [
         {
-          "rating": 5,
+          "rating": 1,
           "title": "",
-          "snippet": "Love it.",
-          "sentiment": "positive"
+          "snippet": "so hard to use",
+          "sentiment": "neutral"
         },
         {
           "rating": 5,
           "title": "",
-          "snippet": "Love it",
+          "snippet": "Works great!",
           "sentiment": "positive"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "bad",
+          "sentiment": "negative"
         },
         {
           "rating": 5,
@@ -127,310 +133,304 @@
           "sentiment": "positive"
         },
         {
-          "rating": 5,
+          "rating": 4,
           "title": "",
-          "snippet": "LOVE IT!",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 5,
-          "title": "",
-          "snippet": "Great",
+          "snippet": "good",
           "sentiment": "positive"
         }
       ]
     },
     "value": {
       "name": "Value & Pricing",
-      "mention_count": 108,
+      "mention_count": 110,
       "sentiment": {
-        "positive": 20,
-        "negative": 42,
-        "neutral": 46
+        "positive": 22,
+        "negative": 41,
+        "neutral": 47
       },
       "pm_focus": "Monetization, value perception",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "INK SCAM ALERT!prntz 5 wasted set up pages - low income & I may need to set it up 5Xsin one day for someone with 5 devices and printing constantly thi",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 5,
-          "title": "",
-          "snippet": "5 Star Worthy!! HP serves all of your needs. Better prices than your department stores. Easy to understand directions and the web site and app are Use",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 5,
-          "title": "",
-          "snippet": "⭐⭐⭐⭐⭐ I’ve had a great experience using the HP Smart app! It makes printing, scanning and managing documents so much easier and more convenient. Conne",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "Very difficult to use. only way to get something to work is to pay for it. at that rate it's worth buying a new printer and getting the demo for free ",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "what terrible company. mandatory updates brick my printer so I have to buy another. never from HP. ever again. good luck with your business model",
+          "snippet": "the fact that I have to have an app with an account to use my printer is wrong.....and stupid. buy a printer that you can use without an app.",
           "sentiment": "neutral"
+        },
+        {
+          "rating": 5,
+          "title": "",
+          "snippet": "hp 6001 printer is excellent! my ink tanks are still half full and that is after 2 years of printing more than the average household. A set of bottles",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "slow and using all my ink, print random HP. not only that I can't just connect to pc, everything about it is a 20 step program with it.",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "softaware and machine hard to use not intuitive forces you to buy their expensive toner",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 5,
+          "title": "",
+          "snippet": "Sends faxes for free! Attachments up to 20MB or 50 pages. Fantastic!",
+          "sentiment": "positive"
         }
       ]
     },
     "connectivity": {
       "name": "Connectivity & Setup",
-      "mention_count": 85,
+      "mention_count": 87,
       "sentiment": {
-        "positive": 13,
-        "negative": 32,
-        "neutral": 40
+        "positive": 15,
+        "negative": 33,
+        "neutral": 39
       },
       "pm_focus": "First-time user experience, connectivity reliability",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "I just can't get the app to connect with the printer, same router and wifi, no reason, does it now and again. drives me nuts",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "150 megabytes cannot connect my printer",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "Horrible app. Constantly does not connect me to my printed. Makes life harder instead of easier. Will be switching Printer brands",
+          "snippet": "Always takes 30 minutes just to connect. Slow and unreliable.",
           "sentiment": "negative"
         },
         {
-          "rating": 5,
+          "rating": 1,
           "title": "",
-          "snippet": "cannot connect my printer to laptop 4 hrs straight.what to do about this people? I'm tired...",
+          "snippet": "Will not connect to device. I hate this app with every fiber of my body. Could not be more disappointed with what should be a simple to function app. ",
           "sentiment": "neutral"
         },
         {
-          "rating": 5,
+          "rating": 2,
           "title": "",
-          "snippet": "⭐⭐⭐⭐⭐ I’ve had a great experience using the HP Smart app! It makes printing, scanning and managing documents so much easier and more convenient. Conne",
-          "sentiment": "positive"
+          "snippet": "poor connection. App continually tells me the printer isn't connected, despite the WiFi icon being lit. takes ages to get a connection that works, des",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "slow and using all my ink, print random HP. not only that I can't just connect to pc, everything about it is a 20 step program with it.",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "almost an year now, still one of the worst printer out their. very poor app. takes a lot of time to connect to printer. highly unreliable app. if ther",
+          "sentiment": "negative"
         }
       ]
     },
     "features": {
       "name": "Feature Requests & Missing Features",
-      "mention_count": 83,
+      "mention_count": 81,
       "sentiment": {
-        "positive": 21,
+        "positive": 17,
         "negative": 28,
-        "neutral": 34
+        "neutral": 36
       },
       "pm_focus": "Product roadmap, feature prioritization",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "INK SCAM ALERT!prntz 5 wasted set up pages - low income & I may need to set it up 5Xsin one day for someone with 5 devices and printing constantly thi",
-          "sentiment": "negative"
+          "snippet": "Will not connect to device. I hate this app with every fiber of my body. Could not be more disappointed with what should be a simple to function app. ",
+          "sentiment": "neutral"
         },
         {
-          "rating": 5,
+          "rating": 4,
           "title": "",
-          "snippet": "5 Star Worthy!! HP serves all of your needs. Better prices than your department stores. Easy to understand directions and the web site and app are Use",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "Very difficult to use. only way to get something to work is to pay for it. at that rate it's worth buying a new printer and getting the demo for free ",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "don't want to print from phone",
+          "snippet": "please no. of page in 1 sheet option also",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "There is absolutely no reason why I should need to download an app to \"Scan to Email\" from my own printer.",
+          "snippet": "almost an year now, still one of the worst printer out their. very poor app. takes a lot of time to connect to printer. highly unreliable app. if ther",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "Horrible! June 2026: Trying to get printer online, connected to HP app, activated on HP instant ink, registered at HP Smart. December 2026: Finally up",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 2,
+          "title": "",
+          "snippet": "Lacks Basic 'Do Not Scale' & 'Multiple Photos Per Sheet' Print Options",
           "sentiment": "neutral"
         }
       ]
     },
     "reliability": {
       "name": "App Reliability & Stability",
-      "mention_count": 75,
+      "mention_count": 78,
       "sentiment": {
         "positive": 4,
-        "negative": 55,
-        "neutral": 16
+        "negative": 59,
+        "neutral": 15
       },
       "pm_focus": "Technical debt, app stability metrics",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "Doesn't work on any of my devices, phone, tablet or laptop. Yes, I'm tech savvy.",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 4,
-          "title": "",
-          "snippet": "slow to load sometimes but usually good at scanning.",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 2,
-          "title": "",
-          "snippet": "always stuck.poor performance. horrible app",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 2,
-          "title": "",
-          "snippet": "Keep getting errors. printer is asleep is constant but only on mobile and I know it's not asleep so it's a mobile app issue. It prints from a pc. App ",
+          "snippet": "Always takes 30 minutes just to connect. Slow and unreliable.",
           "sentiment": "negative"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "doesn't work",
+          "snippet": "slow and using all my ink, print random HP. not only that I can't just connect to pc, everything about it is a 20 step program with it.",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "Very slow app and website and most often there are glitches with transmitting orders to the printer",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "wont let me download the app, turned my phone off twice, must be a glitch somewhere!",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "I used to use my printer to scan a lot. but since the new download, scan is not working on my laptop. Gosh is this fun on my phone - NOT.",
           "sentiment": "negative"
         }
       ]
     },
     "scanning": {
       "name": "Scanning Features",
-      "mention_count": 55,
+      "mention_count": 53,
       "sentiment": {
-        "positive": 18,
-        "negative": 18,
-        "neutral": 19
+        "positive": 19,
+        "negative": 17,
+        "neutral": 17
       },
       "pm_focus": "Secondary feature adoption, scan workflow",
       "sample_reviews": [
         {
           "rating": 4,
           "title": "",
-          "snippet": "slow to load sometimes but usually good at scanning.",
+          "snippet": "It would be good to have cross lines on the scan screen to make sure the mobile phone is in a correct/flat position",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "I used to use my printer to scan a lot. but since the new download, scan is not working on my laptop. Gosh is this fun on my phone - NOT.",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 2,
+          "title": "",
+          "snippet": "often sees the printer but can not scan until reboot printer. can not use the windows app the scan have use phone... expect better HP",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 2,
+          "title": "",
+          "snippet": "I cannot scan or use any of the app features",
           "sentiment": "neutral"
         },
         {
           "rating": 5,
           "title": "",
-          "snippet": "⭐⭐⭐⭐⭐ I’ve had a great experience using the HP Smart app! It makes printing, scanning and managing documents so much easier and more convenient. Conne",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "Did not scan entire pages",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 4,
-          "title": "",
-          "snippet": "Great quality",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "There is absolutely no reason why I should need to download an app to \"Scan to Email\" from my own printer.",
+          "snippet": "HP phone app Scanning is a godsend to their otherwise *lame *lame *lame support fixes.",
           "sentiment": "neutral"
         }
       ]
     },
     "support": {
       "name": "Customer Support & Help",
-      "mention_count": 46,
+      "mention_count": 45,
       "sentiment": {
-        "positive": 13,
-        "negative": 18,
-        "neutral": 15
+        "positive": 14,
+        "negative": 17,
+        "neutral": 14
       },
       "pm_focus": "Support deflection, self-service success",
       "sample_reviews": [
         {
-          "rating": 1,
-          "title": "",
-          "snippet": "INK SCAM ALERT!prntz 5 wasted set up pages - low income & I may need to set it up 5Xsin one day for someone with 5 devices and printing constantly thi",
-          "sentiment": "negative"
-        },
-        {
           "rating": 5,
           "title": "",
-          "snippet": "He helps me get through an issue. And it was great",
+          "snippet": "too good...very helpful....",
           "sentiment": "positive"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "ridiculously impossible to use. two hours into it and still cannot pri t and cannot sczn, despite following g ridiculous instructions to remove app, d",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 5,
-          "title": "",
-          "snippet": "Always buy HP printers for it's durability and great customer service.",
+          "snippet": "I turn on the app and ta da, ...nothing, blank empty thats it , it ain't doing nuthin ,wonderful, what now ,is there another hp app that works ?,HEY .",
           "sentiment": "positive"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "This is a bad app, for bad products from a bad company. Why should you NEED an app to operate a printer? It's most prominent feature is to advertise H",
-          "sentiment": "negative"
+          "snippet": "cancelled subscription and haven't used the printer or had instant ink deliveries. hp have still charged me subscription fee. I will have to cancel wi",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "I may be a bit harsh by giving only 1 star, but I am upset with the way they are handling my case. They have been charging me for a printer I have not",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "Horrible! June 2026: Trying to get printer online, connected to HP app, activated on HP instant ink, registered at HP Smart. December 2026: Finally up",
+          "sentiment": "neutral"
         }
       ]
     },
     "updates": {
       "name": "Updates & Compatibility",
-      "mention_count": 31,
+      "mention_count": 34,
       "sentiment": {
-        "positive": 4,
-        "negative": 18,
-        "neutral": 9
+        "positive": 5,
+        "negative": 17,
+        "neutral": 12
       },
       "pm_focus": "Release management, OS compatibility",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "what terrible company. mandatory updates brick my printer so I have to buy another. never from HP. ever again. good luck with your business model",
+          "snippet": "cancelled subscription and haven't used the printer or had instant ink deliveries. hp have still charged me subscription fee. I will have to cancel wi",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "After no one is able to print in the household anymore, thought the app would need updated. Realised it has been updated and I think that is where the",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "useless app. hp has no option to use scan function for hp 529 all in one printer through OTG mobile connection. printer doesn't has wifi/wireless conn",
+          "snippet": "I may be a bit harsh by giving only 1 star, but I am upset with the way they are handling my case. They have been charging me for a printer I have not",
           "sentiment": "positive"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "the HP printer is never connected. I have to make a thousand restarts and troubleshooting to make it work. and people, I worked at support for HP, so ",
-          "sentiment": "negative"
+          "snippet": "Horrible! June 2026: Trying to get printer online, connected to HP app, activated on HP instant ink, registered at HP Smart. December 2026: Finally up",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 5,
+          "title": "",
+          "snippet": "App updated and Fixed. Thank you.",
+          "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "Worst HP update. Better HP Smart",
-          "sentiment": "negative"
+          "snippet": "recent update has bricked it",
+          "sentiment": "neutral"
         }
       ]
     }

@@ -1,436 +1,436 @@
 {
-  "generated_at": "2026-12-12T08:01:43.941157",
-  "total_reviews": 715,
+  "generated_at": "2026-12-18T20:22:11.141953",
+  "total_reviews": 692,
   "sentiment_summary": {
-    "negative": 97,
-    "neutral": 512,
-    "positive": 106
+    "neutral": 474,
+    "positive": 110,
+    "negative": 108
   },
   "rating_distribution": {
-    "1": 353,
-    "3": 26,
-    "4": 38,
-    "5": 242,
-    "2": 56
+    "1": 346,
+    "5": 234,
+    "2": 54,
+    "4": 37,
+    "3": 21
   },
   "categories": {
     "mobile_experience": {
       "name": "Mobile App Experience",
-      "mention_count": 277,
+      "mention_count": 274,
       "sentiment": {
         "positive": 41,
-        "negative": 56,
-        "neutral": 180
+        "negative": 65,
+        "neutral": 168
       },
       "pm_focus": "App usability, user satisfaction",
       "sample_reviews": [
         {
-          "rating": 3,
+          "rating": 1,
           "title": "",
-          "snippet": "Seit dem letzten Update kann man vom Samsung Galaxy S22 mit OneUi 8/Android 16 aus nicht mehr vom HP Color LaserJet Pro MFP M477fdw aus über das WLAN ",
+          "snippet": "This printer never works when you want or need it to. Very disappointing printer!",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 5,
+          "title": "",
+          "snippet": "Muito bom App Excelente!",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "the fact that I have to have an app with an account to use my printer is wrong.....and stupid. buy a printer that you can use without an app.",
+          "snippet": "horrible super poco amigable, lentisima al imprimir imagenes en papel normal incluso mas de 10 min, adicional no te permite nisiquiera seleccionar cua",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "J'ai installé l'application sur mon PC et impossible de connecter mon imprimante alors que tout fonctionnait parfaitement avec HP smart.",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "Will not connect to device. I hate this app with every fiber of my body. Could not be more disappointed with what should be a simple to function app. ",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 4,
-          "title": "",
-          "snippet": "the app is okay",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "Seit einigen Tagen kann ich nicht mehr scannen obwohl ich die App nochmal komplett neu installiert habe. Drucken funktioniert noch. Gerät und Drucker ",
+          "snippet": "Esse app não resolve nada, não esclarece nada, não ajuda nada. A única coisa que ele ajuda é pra vender, pra comprar ele é uma beleza. Mostra produtos",
           "sentiment": "neutral"
         }
       ]
     },
     "uncategorized": {
       "name": "uncategorized",
-      "mention_count": 272,
+      "mention_count": 262,
       "sentiment": {
-        "positive": 41,
-        "negative": 11,
-        "neutral": 220
+        "positive": 43,
+        "negative": 13,
+        "neutral": 206
       },
       "pm_focus": "",
       "sample_reviews": [
         {
-          "rating": 1,
+          "rating": 5,
           "title": "",
-          "snippet": "so hard to use",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "falla mas que una escopeta de feria",
+          "snippet": "top",
           "sentiment": "neutral"
         },
         {
           "rating": 5,
           "title": "",
-          "snippet": "super",
+          "snippet": "nice 👍",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 5,
+          "title": "",
+          "snippet": "excelente",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "ne trouve pas mon imprimante",
+          "snippet": "Horrível",
           "sentiment": "neutral"
         },
         {
-          "rating": 1,
+          "rating": 2,
           "title": "",
-          "snippet": "l’imprimante fonctionne très mal avec la nouvelle mise à jour .",
+          "snippet": "ok",
           "sentiment": "neutral"
         }
       ]
     },
     "printing": {
       "name": "Print Quality & Functionality",
-      "mention_count": 164,
+      "mention_count": 170,
       "sentiment": {
         "positive": 32,
-        "negative": 46,
+        "negative": 52,
         "neutral": 86
       },
       "pm_focus": "Core value proposition, print reliability",
       "sample_reviews": [
         {
+          "rating": 1,
+          "title": "",
+          "snippet": "This printer never works when you want or need it to. Very disappointing printer!",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "HP Is a nightmare, I bought this goddamn printer but they won't let me use any third party toner, I think their business model is border line illegal ",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 4,
+          "title": "",
+          "snippet": "Easy to nevigate, tools, export options, editing, sufficient for printer tool. However editing in app can lead to errors in final print. Which looks c",
+          "sentiment": "positive"
+        },
+        {
           "rating": 3,
           "title": "",
-          "snippet": "Seit dem letzten Update kann man vom Samsung Galaxy S22 mit OneUi 8/Android 16 aus nicht mehr vom HP Color LaserJet Pro MFP M477fdw aus über das WLAN ",
+          "snippet": "tired of my printer not wanting to work because of this app. tired of paying a monthly subscription for something that barely every works",
           "sentiment": "neutral"
         },
         {
-          "rating": 1,
+          "rating": 2,
           "title": "",
-          "snippet": "the fact that I have to have an app with an account to use my printer is wrong.....and stupid. buy a printer that you can use without an app.",
+          "snippet": "Ik lig er constant mee in de knoop sinds nwe provider. Heb zelfs 2 uur! met HP van alles geprobeerd om de printer opnieuw te verbinden. Ze konden me n",
           "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "Will not connect to device. I hate this app with every fiber of my body. Could not be more disappointed with what should be a simple to function app. ",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 5,
-          "title": "",
-          "snippet": "hp 6001 printer is excellent! my ink tanks are still half full and that is after 2 years of printing more than the average household. A set of bottles",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "I spent an hour trying to print 4 paystubs. Would've been alot faster if I would've just went to the friggin library! This stupid thing kept printing ",
-          "sentiment": "positive"
         }
       ]
     },
     "value": {
       "name": "Value & Pricing",
-      "mention_count": 107,
+      "mention_count": 110,
       "sentiment": {
-        "positive": 16,
-        "negative": 21,
-        "neutral": 70
+        "positive": 19,
+        "negative": 27,
+        "neutral": 64
       },
       "pm_focus": "Monetization, value perception",
       "sample_reviews": [
         {
+          "rating": 1,
+          "title": "",
+          "snippet": "Esse app não resolve nada, não esclarece nada, não ajuda nada. A única coisa que ele ajuda é pra vender, pra comprar ele é uma beleza. Mostra produtos",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "Ich habe einen 5105 ...der Drucker ist gut, die App eine Katastrophe.  Ohne Plugin geht gar nichts.  Über die Option \"Drucken\" ...einfach ein Dokument",
+          "sentiment": "neutral"
+        },
+        {
           "rating": 3,
           "title": "",
-          "snippet": "Seit dem letzten Update kann man vom Samsung Galaxy S22 mit OneUi 8/Android 16 aus nicht mehr vom HP Color LaserJet Pro MFP M477fdw aus über das WLAN ",
+          "snippet": "tired of my printer not wanting to work because of this app. tired of paying a monthly subscription for something that barely every works",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 2,
+          "title": "",
+          "snippet": "Ik lig er constant mee in de knoop sinds nwe provider. Heb zelfs 2 uur! met HP van alles geprobeerd om de printer opnieuw te verbinden. Ze konden me n",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "the fact that I have to have an app with an account to use my printer is wrong.....and stupid. buy a printer that you can use without an app.",
+          "snippet": "Sono inondato dalla pubblicità nell'app telefono e soprattutto quella PC. Vedere nel dettaglio lo stato della stampante è controintuitivo. Premo sul l",
           "sentiment": "neutral"
-        },
-        {
-          "rating": 5,
-          "title": "",
-          "snippet": "hp 6001 printer is excellent! my ink tanks are still half full and that is after 2 years of printing more than the average household. A set of bottles",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "I spent an hour trying to print 4 paystubs. Would've been alot faster if I would've just went to the friggin library! This stupid thing kept printing ",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "slow and using all my ink, print random HP. not only that I can't just connect to pc, everything about it is a 20 step program with it.",
-          "sentiment": "negative"
         }
       ]
     },
     "connectivity": {
       "name": "Connectivity & Setup",
-      "mention_count": 83,
+      "mention_count": 82,
       "sentiment": {
-        "positive": 9,
-        "negative": 22,
-        "neutral": 52
+        "positive": 10,
+        "negative": 25,
+        "neutral": 47
       },
       "pm_focus": "First-time user experience, connectivity reliability",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "Always takes 30 minutes just to connect. Slow and unreliable.",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 3,
-          "title": "",
-          "snippet": "Seit dem letzten Update kann man vom Samsung Galaxy S22 mit OneUi 8/Android 16 aus nicht mehr vom HP Color LaserJet Pro MFP M477fdw aus über das WLAN ",
+          "snippet": "J'ai installé l'application sur mon PC et impossible de connecter mon imprimante alors que tout fonctionnait parfaitement avec HP smart.",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "Will not connect to device. I hate this app with every fiber of my body. Could not be more disappointed with what should be a simple to function app. ",
+          "snippet": "HP é péssima, precisei trocar de Internet e agora não consigo colocar a senha do Wi-Fi na impressora, tentei remover e adicionar de novo e não acha, o",
           "sentiment": "neutral"
         },
         {
-          "rating": 2,
+          "rating": 1,
           "title": "",
-          "snippet": "poor connection. App continually tells me the printer isn't connected, despite the WiFi icon being lit. takes ages to get a connection that works, des",
+          "snippet": "Awful app. Doesn't connect consistently. Scanning is only allowing 1 page before not finding printer. Useless to scan multiple pages to a single PDF.",
           "sentiment": "negative"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "slow and using all my ink, print random HP. not only that I can't just connect to pc, everything about it is a 20 step program with it.",
-          "sentiment": "negative"
+          "snippet": "12/14/26 both devices with the app (android phone and pc) could not recognize my printer being online. i cannot run diagnostics with an \"offline\" prin",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "A recent firmware update disabled local network printing support, breaking standard protocols like IPP that previously worked. The printer now forces ",
+          "sentiment": "positive"
         }
       ]
     },
     "scanning": {
       "name": "Scanning Features",
-      "mention_count": 68,
+      "mention_count": 78,
       "sentiment": {
-        "positive": 12,
-        "negative": 9,
-        "neutral": 47
+        "positive": 14,
+        "negative": 15,
+        "neutral": 49
       },
       "pm_focus": "Secondary feature adoption, scan workflow",
       "sample_reviews": [
         {
-          "rating": 3,
+          "rating": 1,
           "title": "",
-          "snippet": "Seit dem letzten Update kann man vom Samsung Galaxy S22 mit OneUi 8/Android 16 aus nicht mehr vom HP Color LaserJet Pro MFP M477fdw aus über das WLAN ",
+          "snippet": "Scanner wird nicht mehr erkannt. HP 2800 Serie. Bitte nachbessern.",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "Seit einigen Tagen kann ich nicht mehr scannen obwohl ich die App nochmal komplett neu installiert habe. Drucken funktioniert noch. Gerät und Drucker ",
-          "sentiment": "neutral"
+          "snippet": "horrible super poco amigable, lentisima al imprimir imagenes en papel normal incluso mas de 10 min, adicional no te permite nisiquiera seleccionar cua",
+          "sentiment": "negative"
         },
         {
-          "rating": 4,
+          "rating": 2,
           "title": "",
-          "snippet": "It would be good to have cross lines on the scan screen to make sure the mobile phone is in a correct/flat position",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 5,
-          "title": "",
-          "snippet": "no se porque pero se detuvo el escaneo y la tuve que apagar y no se podía apagar hasta q la desconecte",
+          "snippet": "No responde al 100% es un dolor de cabeza el scanner",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "Je ne pas accepter aux diagnostics, malgré que je sois bien connecté au réseau. Je suis extrêmement déçu de médiocre qualité d'impression de la HP col",
+          "snippet": "Ich habe einen 5105 ...der Drucker ist gut, die App eine Katastrophe.  Ohne Plugin geht gar nichts.  Über die Option \"Drucken\" ...einfach ein Dokument",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "Just gets worse ! Stop trying to sell a sub on every screen. We spend money buying your products and then we have go deal with constant shilling for e",
           "sentiment": "neutral"
         }
       ]
     },
     "reliability": {
       "name": "App Reliability & Stability",
-      "mention_count": 52,
+      "mention_count": 56,
       "sentiment": {
-        "positive": 1,
+        "positive": 2,
         "negative": 39,
-        "neutral": 12
+        "neutral": 15
       },
       "pm_focus": "Technical debt, app stability metrics",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "Always takes 30 minutes just to connect. Slow and unreliable.",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "slow and using all my ink, print random HP. not only that I can't just connect to pc, everything about it is a 20 step program with it.",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "Very slow app and website and most often there are glitches with transmitting orders to the printer",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "wont let me download the app, turned my phone off twice, must be a glitch somewhere!",
+          "snippet": "HP Is a nightmare, I bought this goddamn printer but they won't let me use any third party toner, I think their business model is border line illegal ",
           "sentiment": "neutral"
         },
         {
+          "rating": 4,
+          "title": "",
+          "snippet": "Easy to nevigate, tools, export options, editing, sufficient for printer tool. However editing in app can lead to errors in final print. Which looks c",
+          "sentiment": "positive"
+        },
+        {
           "rating": 1,
           "title": "",
-          "snippet": "I used to use my printer to scan a lot. but since the new download, scan is not working on my laptop. Gosh is this fun on my phone - NOT.",
+          "snippet": "Die HP App funktioniert desöfteren garnicht. Zur Zeit ist es unmöglich mit meinem älteren ENVY 5030 einen Scan vorzunehmen. Die App meldet, dass der S",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "So amazed of my first print-scanner devices inktank 415. Since the seller says it doesn't require any cartridge replacemets. Then just a months after,",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "application does not work. cannot share Wi-Fi network with printer. subsequent setup does not initialize. menu completely unresponsive. do not waste y",
           "sentiment": "negative"
         }
       ]
     },
     "features": {
       "name": "Feature Requests & Missing Features",
-      "mention_count": 50,
+      "mention_count": 53,
       "sentiment": {
-        "positive": 10,
-        "negative": 9,
-        "neutral": 31
+        "positive": 11,
+        "negative": 13,
+        "neutral": 29
       },
       "pm_focus": "Product roadmap, feature prioritization",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "Will not connect to device. I hate this app with every fiber of my body. Could not be more disappointed with what should be a simple to function app. ",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 4,
-          "title": "",
-          "snippet": "please no. of page in 1 sheet option also",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "I spent an hour trying to print 4 paystubs. Would've been alot faster if I would've just went to the friggin library! This stupid thing kept printing ",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "almost an year now, still one of the worst printer out their. very poor app. takes a lot of time to connect to printer. highly unreliable app. if ther",
+          "snippet": "This printer never works when you want or need it to. Very disappointing printer!",
           "sentiment": "negative"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "Horrible! June 2026: Trying to get printer online, connected to HP app, activated on HP instant ink, registered at HP Smart. December 2026: Finally up",
+          "snippet": "Ich habe einen 5105 ...der Drucker ist gut, die App eine Katastrophe.  Ohne Plugin geht gar nichts.  Über die Option \"Drucken\" ...einfach ein Dokument",
           "sentiment": "neutral"
+        },
+        {
+          "rating": 4,
+          "title": "",
+          "snippet": "Easy to nevigate, tools, export options, editing, sufficient for printer tool. However editing in app can lead to errors in final print. Which looks c",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 3,
+          "title": "",
+          "snippet": "tired of my printer not wanting to work because of this app. tired of paying a monthly subscription for something that barely every works",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "I will never buy another hp printer! The absolute worst printing experience EVER! I have had nothing but issues trying to print anything with this stu",
+          "sentiment": "negative"
         }
       ]
     },
     "updates": {
       "name": "Updates & Compatibility",
-      "mention_count": 43,
+      "mention_count": 46,
       "sentiment": {
-        "positive": 5,
-        "negative": 7,
-        "neutral": 31
+        "positive": 6,
+        "negative": 10,
+        "neutral": 30
       },
       "pm_focus": "Release management, OS compatibility",
       "sample_reviews": [
         {
-          "rating": 3,
+          "rating": 1,
           "title": "",
-          "snippet": "Seit dem letzten Update kann man vom Samsung Galaxy S22 mit OneUi 8/Android 16 aus nicht mehr vom HP Color LaserJet Pro MFP M477fdw aus über das WLAN ",
+          "snippet": "Esse app não resolve nada, não esclarece nada, não ajuda nada. A única coisa que ele ajuda é pra vender, pra comprar ele é uma beleza. Mostra produtos",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "fizeram alguma atualização no Android que parou de funcionar a minha impressora. só funciona via iPhone agora.",
-          "sentiment": "neutral"
+          "snippet": "Die HP App funktioniert desöfteren garnicht. Zur Zeit ist es unmöglich mit meinem älteren ENVY 5030 einen Scan vorzunehmen. Die App meldet, dass der S",
+          "sentiment": "negative"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "Wat een misser dat bij elke update van de app de verbinding tussen laptop/smartphone en printer verdwenen is en weer volledig opnieuw geinstalleerd mo",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "cancelled subscription and haven't used the printer or had instant ink deliveries. hp have still charged me subscription fee. I will have to cancel wi",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "I may be a bit harsh by giving only 1 star, but I am upset with the way they are handling my case. They have been charging me for a printer I have not",
+          "snippet": "A recent firmware update disabled local network printing support, breaking standard protocols like IPP that previously worked. The printer now forces ",
           "sentiment": "positive"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "Wenn man könnte würde ich hier \"-5☆\" geben - diese App ist der letzte Schrott. Mein Drucker (HP ENVY6020) hat hier noch nie funktioniert-angeblich nic",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "Support team very terrible",
+          "sentiment": "negative"
         }
       ]
     },
     "support": {
       "name": "Customer Support & Help",
-      "mention_count": 31,
+      "mention_count": 33,
       "sentiment": {
-        "positive": 8,
-        "negative": 7,
-        "neutral": 16
+        "positive": 10,
+        "negative": 11,
+        "neutral": 12
       },
       "pm_focus": "Support deflection, self-service success",
       "sample_reviews": [
         {
+          "rating": 2,
+          "title": "",
+          "snippet": "Ik lig er constant mee in de knoop sinds nwe provider. Heb zelfs 2 uur! met HP van alles geprobeerd om de printer opnieuw te verbinden. Ze konden me n",
+          "sentiment": "neutral"
+        },
+        {
           "rating": 5,
           "title": "",
-          "snippet": "too good...very helpful....",
+          "snippet": "products are very helpful",
           "sentiment": "positive"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "I turn on the app and ta da, ...nothing, blank empty thats it , it ain't doing nuthin ,wonderful, what now ,is there another hp app that works ?,HEY .",
+          "snippet": "A recent firmware update disabled local network printing support, breaking standard protocols like IPP that previously worked. The printer now forces ",
           "sentiment": "positive"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "cancelled subscription and haven't used the printer or had instant ink deliveries. hp have still charged me subscription fee. I will have to cancel wi",
-          "sentiment": "neutral"
+          "snippet": "application does not work. cannot share Wi-Fi network with printer. subsequent setup does not initialize. menu completely unresponsive. do not waste y",
+          "sentiment": "negative"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "elke keer melding dat er geen verbinding is en onmogelijk om te printen. werkte voorheen redelijk, nu dus niet meer. cache leegmaken of herinstalleren",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "I may be a bit harsh by giving only 1 star, but I am upset with the way they are handling my case. They have been charging me for a printer I have not",
-          "sentiment": "positive"
+          "snippet": "Support team very terrible",
+          "sentiment": "negative"
         }
       ]
     }

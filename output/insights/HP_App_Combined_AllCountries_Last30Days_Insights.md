@@ -1,8 +1,8 @@
 # HP_App_Combined_AllCountries_Last30Days - Customer Insights Report
 
-**Generated:** 2026-12-12 08:01
+**Generated:** 2026-12-18 20:22
 **Source:** HP_App_Combined_AllCountries_Last30Days.json
-**Total Reviews:** 1482
+**Total Reviews:** 1498
 
 ---
 
@@ -10,12 +10,12 @@
 
 | Metric | Value |
 |--------|-------|
-| Total Reviews | 1482 |
-| Average Rating (from reviews) | 2.70 / 5.0 |
-| Positive Sentiment | 18.4% |
-| Negative Sentiment | 17.7% |
-| 1-Star Reviews | 718 (48.4%) |
-| 5-Star Reviews | 526 (35.5%) |
+| Total Reviews | 1498 |
+| Average Rating (from reviews) | 2.74 / 5.0 |
+| Positive Sentiment | 20.8% |
+| Negative Sentiment | 18.8% |
+| 1-Star Reviews | 728 (48.6%) |
+| 5-Star Reviews | 552 (36.8%) |
 
 ---
 
@@ -23,11 +23,11 @@
 
 | Stars | Count | Percentage |
 |-------|-------|------------|
-| 5 | 526 | 35.5% |
-| 4 | 62 | 4.2% |
-| 3 | 58 | 3.9% |
-| 2 | 118 | 8.0% |
-| 1 | 718 | 48.4% |
+| 5 | 552 | 36.8% |
+| 4 | 64 | 4.3% |
+| 3 | 53 | 3.5% |
+| 2 | 101 | 6.7% |
+| 1 | 728 | 48.6% |
 
 ---
 
@@ -35,22 +35,22 @@
 
 | Rank | Category | Mentions | % of Reviews |
 |------|----------|----------|--------------|
-| 1 | Mobile App Experience | 653 | 44.1% |
-| 2 | Print Quality & Functionality | 517 | 34.9% |
-| 3 | Other | 425 | 28.7% |
-| 4 | Value & Pricing | 265 | 17.9% |
-| 5 | Connectivity & Setup | 195 | 13.2% |
-| 6 | Scanning Features | 192 | 13.0% |
-| 7 | Feature Requests & Missing Features | 162 | 10.9% |
-| 8 | App Reliability & Stability | 135 | 9.1% |
-| 9 | Updates & Compatibility | 113 | 7.6% |
-| 10 | Customer Support & Help | 112 | 7.6% |
+| 1 | Mobile App Experience | 667 | 44.5% |
+| 2 | Print Quality & Functionality | 558 | 37.2% |
+| 3 | Other | 416 | 27.8% |
+| 4 | Value & Pricing | 289 | 19.3% |
+| 5 | Connectivity & Setup | 220 | 14.7% |
+| 6 | Scanning Features | 215 | 14.4% |
+| 7 | Feature Requests & Missing Features | 166 | 11.1% |
+| 8 | App Reliability & Stability | 127 | 8.5% |
+| 9 | Updates & Compatibility | 116 | 7.7% |
+| 10 | Customer Support & Help | 105 | 7.0% |
 
 ---
 
 ## Critical Pain Points
 
-- **App Reliability & Stability**: 72% negative sentiment (135 mentions)
+- **App Reliability & Stability**: 70% negative sentiment (127 mentions)
 
 ---
 

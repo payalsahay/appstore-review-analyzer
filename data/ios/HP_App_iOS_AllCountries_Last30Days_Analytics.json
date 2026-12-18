@@ -1,29 +1,27 @@
 {
-  "scrape_date": "2026-12-04T23:01:15.953287",
-  "total_reviews": 767,
-  "avg_rating": 2.74,
+  "scrape_date": "2026-12-18T20:21:50.340096",
+  "total_reviews": 806,
+  "avg_rating": 2.82,
   "rating_distribution": {
-    "5": 284,
-    "4": 24,
+    "5": 318,
+    "4": 27,
     "3": 32,
-    "2": 62,
-    "1": 365
+    "2": 47,
+    "1": 382
   },
   "version_distribution": {
-    "26.4.3": 400,
-    "26.4.2": 316,
-    "26.5.0": 50,
-    "26.0.0": 1
+    "26.5.0": 481,
+    "26.4.3": 325
   },
-  "one_star_count": 365,
-  "one_star_pct": 47.6,
-  "five_star_count": 284,
-  "five_star_pct": 37.0,
+  "one_star_count": 382,
+  "one_star_pct": 47.4,
+  "five_star_count": 318,
+  "five_star_pct": 39.5,
   "platform": "iOS App Store",
   "country": "AllCountries",
   "date_range": {
-    "from": "2026-11-05",
-    "to": "2026-12-02"
+    "from": "2026-11-18",
+    "to": "2026-12-17"
   },
   "days": 30
 }

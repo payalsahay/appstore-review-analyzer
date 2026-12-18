@@ -1,13 +1,13 @@
 # HP Smart App - Combined Sentiment View (iOS + Android)
 
-**Generated:** 2026-12-12 08:01
+**Generated:** 2026-12-18 20:22
 **App:** HP Smart (iOS: com.hp.hpsmart | Android: com.hp.printercontrol)
 
 ---
 
 ## 🔴 Sentiment Trend: CRITICAL DECLINE
 
-> **Recent reviews 2.12 stars LOWER than all-time combined average— Critical attention needed across both platforms**
+> **Recent reviews 2.13 stars LOWER than all-time combined average— Critical attention needed across both platforms**
 
 ---
 
@@ -15,10 +15,10 @@
 
 | Metric | All-Time Combined | Last 30 Days Combined | Delta |
 |--------|-------------------|-----------------------|-------|
-| **Average Rating** | 4.63 ⭐ | 2.51 ⭐ | -2.12 |
-| **Positive (4-5★)** | 91.1% | 34.1% | -57.0% |
-| **Negative (1-2★)** | 6.8% | 62.0% | +55.2% |
-| **Total Count** | 5,312,167 ratings | 648 reviews | — |
+| **Average Rating** | 4.63 ⭐ | 2.50 ⭐ | -2.13 |
+| **Positive (4-5★)** | 91.2% | 34.8% | -56.4% |
+| **Negative (1-2★)** | 6.7% | 61.7% | +55.0% |
+| **Total Count** | 5,320,661 ratings | 678 reviews | — |
 
 ---
 
@@ -28,17 +28,17 @@
 
 | Platform | Rating | Rating Count | Positive (4-5★) | Negative (1-2★) |
 |----------|--------|-------------|-----------------|-----------------|
-| **iOS App Store** | 4.73 ⭐ | 4,361,051 | 93.7% | 4.4% |
-| **Google Play (US)** | 4.18 ⭐ | 951,116 | 79.5% | 17.7% |
-| **Combined (Weighted)** | **4.63 ⭐** | **5,312,167** | **91.1%** | **6.8%** |
+| **iOS App Store** | 4.73 ⭐ | 4,367,867 | 93.7% | 4.4% |
+| **Google Play (US)** | 4.19 ⭐ | 952,794 | 79.6% | 17.5% |
+| **Combined (Weighted)** | **4.63 ⭐** | **5,320,661** | **91.2%** | **6.7%** |
 
 ### Last 30 Days Reviews
 
 | Platform | Avg Rating | Reviews | Positive (4-5★) | Negative (1-2★) | Period |
 |----------|------------|---------|-----------------|-----------------|--------|
-| **iOS (US)** | 2.57 ⭐ | 355 | 34.6% | 60.6% | 2026-11-05 – 2026-12-02 |
-| **Android (US)** | 2.43 ⭐ | 293 | 33.4% | 63.8% | 2026-11-12 – 2026-12-10 |
-| **Combined** | **2.51 ⭐** | **648** | **34.1%** | **62.0%** | — |
+| **iOS (US)** | 2.57 ⭐ | 390 | 35.9% | 59.7% | 2026-11-18 – 2026-12-17 |
+| **Android (US)** | 2.41 ⭐ | 288 | 33.3% | 64.2% | 2026-11-18 – 2026-12-17 |
+| **Combined** | **2.50 ⭐** | **678** | **34.8%** | **61.7%** | — |
 
 ---
 
@@ -48,11 +48,11 @@
 
 | Rating | All-Time Count | All-Time % | Last 30d Count | Last 30d % | Delta | Trend |
 |--------|---------------|------------|----------------|------------|-------|-------|
-| 5 ⭐ | 4,487,952 | 84.5% | 199 | 30.7% | -53.8% | 📉 |
-| 4 ⭐ | 353,189 | 6.6% | 22 | 3.4% | -3.2% | 📉 |
-| 3 ⭐ | 111,595 | 2.1% | 25 | 3.9% | +1.8% | 📈 |
-| 2 ⭐ | 55,673 | 1.0% | 64 | 9.9% | +8.9% | 📈 |
-| 1 ⭐ | 303,744 | 5.7% | 338 | 52.2% | +46.5% | 📈 |
+| 5 ⭐ | 4,496,723 | 84.5% | 209 | 30.8% | -53.7% | 📉 |
+| 4 ⭐ | 353,605 | 6.6% | 27 | 4.0% | -2.6% | 📉 |
+| 3 ⭐ | 111,724 | 2.1% | 24 | 3.5% | +1.4% | 📈 |
+| 2 ⭐ | 55,244 | 1.0% | 55 | 8.1% | +7.1% | 📈 |
+| 1 ⭐ | 303,346 | 5.7% | 363 | 53.5% | +47.8% | 📈 |
 
 ### Visual Distribution
 
@@ -67,40 +67,40 @@
 
 **iOS — Last 30 Days:**
 ```
-5⭐ █████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░ 32.7%
-4⭐ █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2.0%
-3⭐ ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 4.8%
-2⭐ ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 11.0%
-1⭐ ████████████████████░░░░░░░░░░░░░░░░░░░░ 49.6%
+5⭐ █████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░ 33.3%
+4⭐ █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2.6%
+3⭐ ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 4.4%
+2⭐ ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 7.4%
+1⭐ █████████████████████░░░░░░░░░░░░░░░░░░░ 52.3%
 ```
 
 **Android — Last 30 Days:**
 ```
-5⭐ ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 28.3%
-4⭐ ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 5.1%
-3⭐ █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2.7%
-2⭐ ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 8.5%
-1⭐ ██████████████████████░░░░░░░░░░░░░░░░░░ 55.3%
+5⭐ ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 27.4%
+4⭐ ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 5.9%
+3⭐ █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2.4%
+2⭐ ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 9.0%
+1⭐ ██████████████████████░░░░░░░░░░░░░░░░░░ 55.2%
 ```
 
 **Combined iOS + Android — Last 30 Days:**
 ```
-5⭐ ████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 30.7%
-4⭐ █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 3.4%
-3⭐ ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 3.9%
-2⭐ ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 9.9%
-1⭐ █████████████████████░░░░░░░░░░░░░░░░░░░ 52.2%
+5⭐ ████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 30.8%
+4⭐ ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 4.0%
+3⭐ █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 3.5%
+2⭐ ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 8.1%
+1⭐ █████████████████████░░░░░░░░░░░░░░░░░░░ 53.5%
 ```
 
 ---
 
-## Sentiment Analysis (Combined US Last 30 Days — 648 Reviews)
+## Sentiment Analysis (Combined US Last 30 Days — 678 Reviews)
 
 | Sentiment | Count | % |
 |-----------|-------|---|
-| Positive | 189 | 29.2% |
-| Neutral | 254 | 39.2% |
-| Negative | 205 | 31.6% |
+| Positive | 212 | 31.3% |
+| Neutral | 241 | 35.5% |
+| Negative | 225 | 33.2% |
 
 ---
 
@@ -108,15 +108,15 @@
 
 | Rank | Category | Mentions | % of Reviews | Net Sentiment |
 |------|----------|----------|--------------|---------------|
-| 1 | Print Quality & Functionality | 356 | 54.9% | 🔴 Negative (89P / 134N) |
-| 2 | Mobile App Experience | 302 | 46.6% | 🔴 Negative (92P / 113N) |
-| 3 | Value & Pricing | 151 | 23.3% | 🔴 Negative (31P / 58N) |
-| 4 | Connectivity & Setup | 130 | 20.1% | 🔴 Negative (23P / 57N) |
-| 5 | Feature Requests & Missing Features | 124 | 19.1% | 🔴 Negative (29P / 35N) |
-| 6 | App Reliability & Stability | 90 | 13.9% | 🔴 Critical (1P / 76N) |
-| 7 | Scanning Features | 89 | 13.7% | 🟢 Positive (31P / 24N) |
-| 8 | Customer Support & Help | 80 | 12.3% | 🔴 Negative (19P / 30N) |
-| 9 | Updates & Compatibility | 60 | 9.3% | 🔴 Negative (9P / 25N) |
+| 1 | Print Quality & Functionality | 388 | 57.2% | 🔴 Negative (103P / 151N) |
+| 2 | Mobile App Experience | 316 | 46.6% | 🔴 Negative (106P / 117N) |
+| 3 | Value & Pricing | 165 | 24.3% | 🔴 Negative (44P / 72N) |
+| 4 | Connectivity & Setup | 140 | 20.6% | 🔴 Negative (28P / 59N) |
+| 5 | Feature Requests & Missing Features | 131 | 19.3% | 🔴 Negative (33P / 45N) |
+| 6 | Scanning Features | 102 | 15.0% | 🟢 Positive (43P / 30N) |
+| 7 | App Reliability & Stability | 81 | 11.9% | 🔴 Critical (5P / 66N) |
+| 8 | Customer Support & Help | 75 | 11.1% | 🔴 Negative (24P / 31N) |
+| 9 | Updates & Compatibility | 61 | 9.0% | 🔴 Negative (12P / 30N) |
 
 ---
 
@@ -127,8 +127,8 @@
 | App Name | HP Smart | HP Smart |
 | App ID | com.hp.hpsmart (469284907) | com.hp.printercontrol |
 | Current Version | 26.5.0 | N/A |
-| All-Time Avg Rating | 4.73 ⭐ | 4.18 ⭐ |
-| Total Ratings | 4,361,051 | 951,116 |
+| All-Time Avg Rating | 4.73 ⭐ | 4.19 ⭐ |
+| Total Ratings | 4,367,867 | 952,794 |
 | Total Installs | — | 100,000,000+ |
 | Developer | HP Inc. | HP Inc. |
 
@@ -138,10 +138,10 @@
 
 | Data Set | Platform | Count | Source |
 |----------|----------|-------|--------|
-| All-Time iOS Ratings + Histogram | App Store (US) | 4,361,051 ratings | Apple storefront API (fetched 2026-12-12) |
-| All-Time Android Ratings + Histogram | Google Play (US) | 951,116 ratings | google-play-scraper |
-| Last 30 Days iOS Reviews | App Store (US) | 355 reviews | 2026-11-05 – 2026-12-02 |
-| Last 30 Days Android Reviews | Google Play (US) | 293 reviews | 2026-11-12 – 2026-12-10 |
+| All-Time iOS Ratings + Histogram | App Store (US) | 4,367,867 ratings | Apple storefront API (fetched 2026-12-18) |
+| All-Time Android Ratings + Histogram | Google Play (US) | 952,794 ratings | google-play-scraper |
+| Last 30 Days iOS Reviews | App Store (US) | 390 reviews | 2026-11-18 – 2026-12-17 |
+| Last 30 Days Android Reviews | Google Play (US) | 288 reviews | 2026-11-18 – 2026-12-17 |
 
 ---
 *Generated automatically by weekly_friday_scraper.py*

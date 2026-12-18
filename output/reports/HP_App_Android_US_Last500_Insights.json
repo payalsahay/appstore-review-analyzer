@@ -1,267 +1,267 @@
 {
-  "generated_at": "2026-12-12T08:01:43.955048",
+  "generated_at": "2026-12-18T20:22:11.153389",
   "total_reviews": 500,
   "sentiment_summary": {
-    "negative": 155,
-    "neutral": 189,
-    "positive": 156
+    "positive": 155,
+    "negative": 156,
+    "neutral": 189
   },
   "rating_distribution": {
-    "1": 277,
-    "4": 24,
-    "5": 146,
-    "2": 33,
-    "3": 20
+    "5": 147,
+    "1": 276,
+    "2": 34,
+    "4": 26,
+    "3": 17
   },
   "categories": {
     "printing": {
       "name": "Print Quality & Functionality",
-      "mention_count": 218,
+      "mention_count": 219,
       "sentiment": {
         "positive": 50,
-        "negative": 80,
-        "neutral": 88
+        "negative": 82,
+        "neutral": 87
       },
       "pm_focus": "Core value proposition, print reliability",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "the fact that I have to have an app with an account to use my printer is wrong.....and stupid. buy a printer that you can use without an app.",
-          "sentiment": "neutral"
+          "snippet": "This printer never works when you want or need it to. Very disappointing printer!",
+          "sentiment": "negative"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "Will not connect to device. I hate this app with every fiber of my body. Could not be more disappointed with what should be a simple to function app. ",
+          "snippet": "HP Is a nightmare, I bought this goddamn printer but they won't let me use any third party toner, I think their business model is border line illegal ",
           "sentiment": "neutral"
         },
         {
-          "rating": 5,
+          "rating": 4,
           "title": "",
-          "snippet": "hp 6001 printer is excellent! my ink tanks are still half full and that is after 2 years of printing more than the average household. A set of bottles",
+          "snippet": "Easy to nevigate, tools, export options, editing, sufficient for printer tool. However editing in app can lead to errors in final print. Which looks c",
           "sentiment": "positive"
         },
         {
-          "rating": 2,
+          "rating": 3,
           "title": "",
-          "snippet": "poor connection. App continually tells me the printer isn't connected, despite the WiFi icon being lit. takes ages to get a connection that works, des",
-          "sentiment": "negative"
+          "snippet": "tired of my printer not wanting to work because of this app. tired of paying a monthly subscription for something that barely every works",
+          "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "slow and using all my ink, print random HP. not only that I can't just connect to pc, everything about it is a 20 step program with it.",
-          "sentiment": "negative"
+          "snippet": "Just gets worse ! Stop trying to sell a sub on every screen. We spend money buying your products and then we have go deal with constant shilling for e",
+          "sentiment": "neutral"
         }
       ]
     },
     "mobile_experience": {
       "name": "Mobile App Experience",
-      "mention_count": 214,
+      "mention_count": 212,
       "sentiment": {
-        "positive": 63,
-        "negative": 83,
-        "neutral": 68
+        "positive": 56,
+        "negative": 85,
+        "neutral": 71
       },
       "pm_focus": "App usability, user satisfaction",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "the fact that I have to have an app with an account to use my printer is wrong.....and stupid. buy a printer that you can use without an app.",
-          "sentiment": "neutral"
+          "snippet": "This printer never works when you want or need it to. Very disappointing printer!",
+          "sentiment": "negative"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "Will not connect to device. I hate this app with every fiber of my body. Could not be more disappointed with what should be a simple to function app. ",
+          "snippet": "HP Is a nightmare, I bought this goddamn printer but they won't let me use any third party toner, I think their business model is border line illegal ",
           "sentiment": "neutral"
-        },
-        {
-          "rating": 4,
-          "title": "",
-          "snippet": "the app is okay",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 4,
-          "title": "",
-          "snippet": "It would be good to have cross lines on the scan screen to make sure the mobile phone is in a correct/flat position",
-          "sentiment": "positive"
         },
         {
           "rating": 2,
           "title": "",
-          "snippet": "poor connection. App continually tells me the printer isn't connected, despite the WiFi icon being lit. takes ages to get a connection that works, des",
-          "sentiment": "negative"
+          "snippet": "it's a struggle to open the app sometimes",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 4,
+          "title": "",
+          "snippet": "Easy to nevigate, tools, export options, editing, sufficient for printer tool. However editing in app can lead to errors in final print. Which looks c",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 3,
+          "title": "",
+          "snippet": "tired of my printer not wanting to work because of this app. tired of paying a monthly subscription for something that barely every works",
+          "sentiment": "neutral"
         }
       ]
     },
     "uncategorized": {
       "name": "uncategorized",
-      "mention_count": 112,
+      "mention_count": 120,
       "sentiment": {
-        "positive": 60,
-        "negative": 18,
-        "neutral": 34
+        "positive": 65,
+        "negative": 20,
+        "neutral": 35
       },
       "pm_focus": "",
       "sample_reviews": [
         {
-          "rating": 1,
+          "rating": 5,
           "title": "",
-          "snippet": "so hard to use",
+          "snippet": "nice 👍",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 2,
+          "title": "",
+          "snippet": "ok",
           "sentiment": "neutral"
         },
         {
           "rating": 5,
           "title": "",
-          "snippet": "Works great!",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "bad",
-          "sentiment": "negative"
+          "snippet": "👍",
+          "sentiment": "neutral"
         },
         {
           "rating": 5,
           "title": "",
-          "snippet": "good",
+          "snippet": "have had it for many years. it has given us great service.",
           "sentiment": "positive"
         },
         {
-          "rating": 4,
+          "rating": 5,
           "title": "",
-          "snippet": "good",
+          "snippet": "excellent service by HP",
           "sentiment": "positive"
         }
       ]
     },
     "value": {
       "name": "Value & Pricing",
-      "mention_count": 110,
+      "mention_count": 108,
       "sentiment": {
-        "positive": 22,
-        "negative": 41,
-        "neutral": 47
+        "positive": 24,
+        "negative": 40,
+        "neutral": 44
       },
       "pm_focus": "Monetization, value perception",
       "sample_reviews": [
         {
-          "rating": 1,
+          "rating": 3,
           "title": "",
-          "snippet": "the fact that I have to have an app with an account to use my printer is wrong.....and stupid. buy a printer that you can use without an app.",
+          "snippet": "tired of my printer not wanting to work because of this app. tired of paying a monthly subscription for something that barely every works",
           "sentiment": "neutral"
         },
         {
-          "rating": 5,
+          "rating": 1,
           "title": "",
-          "snippet": "hp 6001 printer is excellent! my ink tanks are still half full and that is after 2 years of printing more than the average household. A set of bottles",
-          "sentiment": "positive"
+          "snippet": "Just gets worse ! Stop trying to sell a sub on every screen. We spend money buying your products and then we have go deal with constant shilling for e",
+          "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "slow and using all my ink, print random HP. not only that I can't just connect to pc, everything about it is a 20 step program with it.",
+          "snippet": "I will never buy another hp printer! The absolute worst printing experience EVER! I have had nothing but issues trying to print anything with this stu",
           "sentiment": "negative"
         },
         {
-          "rating": 1,
-          "title": "",
-          "snippet": "softaware and machine hard to use not intuitive forces you to buy their expensive toner",
-          "sentiment": "neutral"
-        },
-        {
           "rating": 5,
           "title": "",
-          "snippet": "Sends faxes for free! Attachments up to 20MB or 50 pages. Fantastic!",
+          "snippet": "products are very helpful",
           "sentiment": "positive"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "Billing is a ripoff. I was billed three times in one month. Within 1 month, I've been billed three times. If I was unable to use my printer, why have ",
+          "sentiment": "neutral"
         }
       ]
     },
     "connectivity": {
       "name": "Connectivity & Setup",
-      "mention_count": 87,
+      "mention_count": 89,
       "sentiment": {
-        "positive": 15,
-        "negative": 33,
-        "neutral": 39
+        "positive": 17,
+        "negative": 36,
+        "neutral": 36
       },
       "pm_focus": "First-time user experience, connectivity reliability",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "Always takes 30 minutes just to connect. Slow and unreliable.",
+          "snippet": "Awful app. Doesn't connect consistently. Scanning is only allowing 1 page before not finding printer. Useless to scan multiple pages to a single PDF.",
           "sentiment": "negative"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "Will not connect to device. I hate this app with every fiber of my body. Could not be more disappointed with what should be a simple to function app. ",
+          "snippet": "12/14/26 both devices with the app (android phone and pc) could not recognize my printer being online. i cannot run diagnostics with an \"offline\" prin",
           "sentiment": "neutral"
         },
         {
-          "rating": 2,
+          "rating": 1,
           "title": "",
-          "snippet": "poor connection. App continually tells me the printer isn't connected, despite the WiFi icon being lit. takes ages to get a connection that works, des",
-          "sentiment": "negative"
+          "snippet": "A recent firmware update disabled local network printing support, breaking standard protocols like IPP that previously worked. The printer now forces ",
+          "sentiment": "positive"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "slow and using all my ink, print random HP. not only that I can't just connect to pc, everything about it is a 20 step program with it.",
-          "sentiment": "negative"
+          "snippet": "HP printers were once the best you could buy. Now, the printer refuses to connect to WiFi, and it asks if I want to connect by Ethernet cable instead.",
+          "sentiment": "positive"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "almost an year now, still one of the worst printer out their. very poor app. takes a lot of time to connect to printer. highly unreliable app. if ther",
+          "snippet": "application does not work. cannot share Wi-Fi network with printer. subsequent setup does not initialize. menu completely unresponsive. do not waste y",
           "sentiment": "negative"
         }
       ]
     },
     "features": {
       "name": "Feature Requests & Missing Features",
-      "mention_count": 81,
+      "mention_count": 84,
       "sentiment": {
         "positive": 17,
-        "negative": 28,
-        "neutral": 36
+        "negative": 27,
+        "neutral": 40
       },
       "pm_focus": "Product roadmap, feature prioritization",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "Will not connect to device. I hate this app with every fiber of my body. Could not be more disappointed with what should be a simple to function app. ",
-          "sentiment": "neutral"
+          "snippet": "This printer never works when you want or need it to. Very disappointing printer!",
+          "sentiment": "negative"
         },
         {
           "rating": 4,
           "title": "",
-          "snippet": "please no. of page in 1 sheet option also",
+          "snippet": "Easy to nevigate, tools, export options, editing, sufficient for printer tool. However editing in app can lead to errors in final print. Which looks c",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 3,
+          "title": "",
+          "snippet": "tired of my printer not wanting to work because of this app. tired of paying a monthly subscription for something that barely every works",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "almost an year now, still one of the worst printer out their. very poor app. takes a lot of time to connect to printer. highly unreliable app. if ther",
+          "snippet": "I will never buy another hp printer! The absolute worst printing experience EVER! I have had nothing but issues trying to print anything with this stu",
           "sentiment": "negative"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "Horrible! June 2026: Trying to get printer online, connected to HP app, activated on HP instant ink, registered at HP Smart. December 2026: Finally up",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 2,
-          "title": "",
-          "snippet": "Lacks Basic 'Do Not Scale' & 'Multiple Photos Per Sheet' Print Options",
+          "snippet": "12/14/26 both devices with the app (android phone and pc) could not recognize my printer being online. i cannot run diagnostics with an \"offline\" prin",
           "sentiment": "neutral"
         }
       ]
@@ -270,141 +270,159 @@
       "name": "App Reliability & Stability",
       "mention_count": 78,
       "sentiment": {
-        "positive": 4,
-        "negative": 59,
-        "neutral": 15
+        "positive": 5,
+        "negative": 61,
+        "neutral": 12
       },
       "pm_focus": "Technical debt, app stability metrics",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
-          "snippet": "Always takes 30 minutes just to connect. Slow and unreliable.",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "slow and using all my ink, print random HP. not only that I can't just connect to pc, everything about it is a 20 step program with it.",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "Very slow app and website and most often there are glitches with transmitting orders to the printer",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "wont let me download the app, turned my phone off twice, must be a glitch somewhere!",
+          "snippet": "HP Is a nightmare, I bought this goddamn printer but they won't let me use any third party toner, I think their business model is border line illegal ",
           "sentiment": "neutral"
         },
         {
+          "rating": 4,
+          "title": "",
+          "snippet": "Easy to nevigate, tools, export options, editing, sufficient for printer tool. However editing in app can lead to errors in final print. Which looks c",
+          "sentiment": "positive"
+        },
+        {
           "rating": 1,
           "title": "",
-          "snippet": "I used to use my printer to scan a lot. but since the new download, scan is not working on my laptop. Gosh is this fun on my phone - NOT.",
+          "snippet": "So amazed of my first print-scanner devices inktank 415. Since the seller says it doesn't require any cartridge replacemets. Then just a months after,",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "application does not work. cannot share Wi-Fi network with printer. subsequent setup does not initialize. menu completely unresponsive. do not waste y",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 3,
+          "title": "",
+          "snippet": "the app is slower and more glitchy than when I first bought the printer.",
           "sentiment": "negative"
         }
       ]
     },
     "scanning": {
       "name": "Scanning Features",
-      "mention_count": 53,
+      "mention_count": 47,
       "sentiment": {
-        "positive": 19,
-        "negative": 17,
-        "neutral": 17
+        "positive": 17,
+        "negative": 16,
+        "neutral": 14
       },
       "pm_focus": "Secondary feature adoption, scan workflow",
       "sample_reviews": [
         {
-          "rating": 4,
+          "rating": 1,
           "title": "",
-          "snippet": "It would be good to have cross lines on the scan screen to make sure the mobile phone is in a correct/flat position",
-          "sentiment": "positive"
+          "snippet": "Just gets worse ! Stop trying to sell a sub on every screen. We spend money buying your products and then we have go deal with constant shilling for e",
+          "sentiment": "neutral"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "I used to use my printer to scan a lot. but since the new download, scan is not working on my laptop. Gosh is this fun on my phone - NOT.",
+          "snippet": "Absolutely scandalous",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "Awful app. Doesn't connect consistently. Scanning is only allowing 1 page before not finding printer. Useless to scan multiple pages to a single PDF.",
           "sentiment": "negative"
         },
         {
-          "rating": 2,
+          "rating": 4,
           "title": "",
-          "snippet": "often sees the printer but can not scan until reboot printer. can not use the windows app the scan have use phone... expect better HP",
+          "snippet": "Make it scan and print from document feeder",
           "sentiment": "neutral"
         },
         {
-          "rating": 2,
+          "rating": 1,
           "title": "",
-          "snippet": "I cannot scan or use any of the app features",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 5,
-          "title": "",
-          "snippet": "HP phone app Scanning is a godsend to their otherwise *lame *lame *lame support fixes.",
-          "sentiment": "neutral"
+          "snippet": "HP printers were once the best you could buy. Now, the printer refuses to connect to WiFi, and it asks if I want to connect by Ethernet cable instead.",
+          "sentiment": "positive"
         }
       ]
     },
     "support": {
       "name": "Customer Support & Help",
-      "mention_count": 45,
+      "mention_count": 43,
       "sentiment": {
-        "positive": 14,
+        "positive": 15,
         "negative": 17,
-        "neutral": 14
+        "neutral": 11
       },
       "pm_focus": "Support deflection, self-service success",
       "sample_reviews": [
         {
           "rating": 5,
           "title": "",
-          "snippet": "too good...very helpful....",
+          "snippet": "products are very helpful",
           "sentiment": "positive"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "I turn on the app and ta da, ...nothing, blank empty thats it , it ain't doing nuthin ,wonderful, what now ,is there another hp app that works ?,HEY .",
+          "snippet": "A recent firmware update disabled local network printing support, breaking standard protocols like IPP that previously worked. The printer now forces ",
           "sentiment": "positive"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "cancelled subscription and haven't used the printer or had instant ink deliveries. hp have still charged me subscription fee. I will have to cancel wi",
-          "sentiment": "neutral"
+          "snippet": "application does not work. cannot share Wi-Fi network with printer. subsequent setup does not initialize. menu completely unresponsive. do not waste y",
+          "sentiment": "negative"
         },
         {
           "rating": 1,
           "title": "",
-          "snippet": "I may be a bit harsh by giving only 1 star, but I am upset with the way they are handling my case. They have been charging me for a printer I have not",
+          "snippet": "Support team very terrible",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "HP Officejet pro 8125 is junk i have been working on this printer for almost 2 weeks and with Supposedly HP tec.On the phone and he wanted me to pay h",
           "sentiment": "positive"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "Horrible! June 2026: Trying to get printer online, connected to HP app, activated on HP instant ink, registered at HP Smart. December 2026: Finally up",
-          "sentiment": "neutral"
         }
       ]
     },
     "updates": {
       "name": "Updates & Compatibility",
-      "mention_count": 34,
+      "mention_count": 32,
       "sentiment": {
-        "positive": 5,
-        "negative": 17,
-        "neutral": 12
+        "positive": 6,
+        "negative": 15,
+        "neutral": 11
       },
       "pm_focus": "Release management, OS compatibility",
       "sample_reviews": [
         {
           "rating": 1,
           "title": "",
+          "snippet": "A recent firmware update disabled local network printing support, breaking standard protocols like IPP that previously worked. The printer now forces ",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "Support team very terrible",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
+          "snippet": "worst app ever, I hate this app so.much and made by a tech company!!?? I don't get it I've literally been trying to update my subscription for aonth a",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "",
           "snippet": "cancelled subscription and haven't used the printer or had instant ink deliveries. hp have still charged me subscription fee. I will have to cancel wi",
           "sentiment": "neutral"
         },
@@ -413,24 +431,6 @@
           "title": "",
           "snippet": "I may be a bit harsh by giving only 1 star, but I am upset with the way they are handling my case. They have been charging me for a printer I have not",
           "sentiment": "positive"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "Horrible! June 2026: Trying to get printer online, connected to HP app, activated on HP instant ink, registered at HP Smart. December 2026: Finally up",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 5,
-          "title": "",
-          "snippet": "App updated and Fixed. Thank you.",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "",
-          "snippet": "recent update has bricked it",
-          "sentiment": "neutral"
         }
       ]
     }

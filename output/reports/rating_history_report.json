@@ -1,76 +1,76 @@
 {
-  "generated_at": "2026-12-12T08:01:44.377852",
-  "generated_date": "2026-12-12",
+  "generated_at": "2026-12-18T20:22:11.441447",
+  "generated_date": "2026-12-18",
   "summary": {
     "ios": {
-      "current_rating": 4.72946,
-      "rating_count": 4295198,
+      "current_rating": 4.72924,
+      "rating_count": 4302015,
       "current_version": "26.5.0",
-      "current_version_rating": 4.72946,
+      "current_version_rating": 4.72924,
       "histogram": [
-        155513,
-        35508,
-        84671,
-        280810,
-        3804549
+        156004,
+        35575,
+        84802,
+        281184,
+        3810302
       ]
     },
     "android": {
-      "current_rating": 4.1802573,
-      "rating_count": 951116,
+      "current_rating": 4.1869326,
+      "rating_count": 952794,
       "installs": "100,000,000+",
       "histogram": [
-        148231,
-        20165,
-        26924,
-        72379,
-        683403
+        147342,
+        19669,
+        26922,
+        72421,
+        686421
       ]
     }
   },
   "trends": {
     "ios": {
       "30_day": {
-        "current": 4.72946,
-        "oldest": 4.73052,
+        "current": 4.72924,
+        "oldest": 4.73031,
         "change": -0.0,
         "trend": "stable",
         "entries": 5,
         "avg_rating": 4.73,
-        "min_rating": 4.72946,
-        "max_rating": 4.73052
+        "min_rating": 4.72924,
+        "max_rating": 4.73031
       },
       "90_day": {
-        "current": 4.72946,
-        "oldest": 4.73278,
+        "current": 4.72924,
+        "oldest": 4.7325,
         "change": -0.0,
         "trend": "stable",
         "entries": 13,
         "avg_rating": 4.73,
-        "min_rating": 4.72946,
-        "max_rating": 4.73278
+        "min_rating": 4.72924,
+        "max_rating": 4.7325
       }
     },
     "android": {
       "30_day": {
-        "current": 4.1802573,
-        "oldest": 4.163024,
+        "current": 4.1869326,
+        "oldest": 4.165907,
         "change": 0.02,
         "trend": "stable",
         "entries": 5,
-        "avg_rating": 4.17,
-        "min_rating": 4.163024,
-        "max_rating": 4.1802573
+        "avg_rating": 4.18,
+        "min_rating": 4.165907,
+        "max_rating": 4.1869326
       },
       "90_day": {
-        "current": 4.1802573,
-        "oldest": 4.119497,
+        "current": 4.1869326,
+        "oldest": 4.12204,
         "change": 0.06,
         "trend": "stable",
         "entries": 13,
         "avg_rating": 4.15,
-        "min_rating": 4.119497,
-        "max_rating": 4.1802573
+        "min_rating": 4.12204,
+        "max_rating": 4.1869326
       }
     }
   },
@@ -1771,6 +1771,21 @@
           84671,
           280810,
           3804549
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "timestamp": "2026-12-18T20:19:53.363618",
+        "country": "us",
+        "rating": 4.72924,
+        "rating_count": 4302015,
+        "current_version_rating": 4.72924,
+        "histogram": [
+          156004,
+          35575,
+          84802,
+          281184,
+          3810302
         ]
       }
     ],
@@ -3724,11 +3739,26 @@
           72379,
           683403
         ]
+      },
+      {
+        "date": "2026-12-18",
+        "timestamp": "2026-12-18T20:19:53.363618",
+        "country": "us",
+        "rating": 4.1869326,
+        "rating_count": 952794,
+        "installs": "100,000,000+",
+        "histogram": [
+          147342,
+          19669,
+          26922,
+          72421,
+          686421
+        ]
       }
     ]
   },
   "data_points": {
-    "ios_count": 129,
-    "android_count": 130
+    "ios_count": 130,
+    "android_count": 131
   }
 }

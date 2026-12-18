@@ -1,8 +1,8 @@
 # HP_App_Android_AllCountries_Last30Days - Customer Insights Report
 
-**Generated:** 2026-12-12 08:01
+**Generated:** 2026-12-18 20:22
 **Source:** HP_App_Android_AllCountries_Last30Days.json
-**Total Reviews:** 715
+**Total Reviews:** 692
 
 ---
 
@@ -10,8 +10,8 @@
 
 | Metric | Value |
 |--------|-------|
-| Current Store Rating | **4.18** / 5.0 |
-| Total Ratings | 951,116 |
+| Current Store Rating | **4.19** / 5.0 |
+| Total Ratings | 952,794 |
 | Total Installs | 100,000,000+ |
 
 ### 30-Day Rating Trend
@@ -20,8 +20,8 @@
 |--------|-------|
 | Trend | Stable (stable) |
 | Change | +0.02 |
-| Average (30 days) | 4.17 |
-| Range | 4.16 - 4.18 |
+| Average (30 days) | 4.18 |
+| Range | 4.17 - 4.19 |
 | Data Points | 5 |
 
 ---
@@ -30,12 +30,12 @@
 
 | Metric | Value |
 |--------|-------|
-| Total Reviews | 715 |
-| Average Rating (from reviews) | 2.66 / 5.0 |
-| Positive Sentiment | 14.8% |
-| Negative Sentiment | 13.6% |
-| 1-Star Reviews | 353 (49.4%) |
-| 5-Star Reviews | 242 (33.8%) |
+| Total Reviews | 692 |
+| Average Rating (from reviews) | 2.65 / 5.0 |
+| Positive Sentiment | 15.9% |
+| Negative Sentiment | 15.6% |
+| 1-Star Reviews | 346 (50.0%) |
+| 5-Star Reviews | 234 (33.8%) |
 
 ---
 
@@ -43,11 +43,11 @@
 
 | Stars | Count | Percentage |
 |-------|-------|------------|
-| 5 | 242 | 33.8% |
-| 4 | 38 | 5.3% |
-| 3 | 26 | 3.6% |
-| 2 | 56 | 7.8% |
-| 1 | 353 | 49.4% |
+| 5 | 234 | 33.8% |
+| 4 | 37 | 5.3% |
+| 3 | 21 | 3.0% |
+| 2 | 54 | 7.8% |
+| 1 | 346 | 50.0% |
 
 ---
 
@@ -55,22 +55,22 @@
 
 | Rank | Category | Mentions | % of Reviews |
 |------|----------|----------|--------------|
-| 1 | Mobile App Experience | 277 | 38.7% |
-| 2 | Other | 272 | 38.0% |
-| 3 | Print Quality & Functionality | 164 | 22.9% |
-| 4 | Value & Pricing | 107 | 15.0% |
-| 5 | Connectivity & Setup | 83 | 11.6% |
-| 6 | Scanning Features | 68 | 9.5% |
-| 7 | App Reliability & Stability | 52 | 7.3% |
-| 8 | Feature Requests & Missing Features | 50 | 7.0% |
-| 9 | Updates & Compatibility | 43 | 6.0% |
-| 10 | Customer Support & Help | 31 | 4.3% |
+| 1 | Mobile App Experience | 274 | 39.6% |
+| 2 | Other | 262 | 37.9% |
+| 3 | Print Quality & Functionality | 170 | 24.6% |
+| 4 | Value & Pricing | 110 | 15.9% |
+| 5 | Connectivity & Setup | 82 | 11.8% |
+| 6 | Scanning Features | 78 | 11.3% |
+| 7 | App Reliability & Stability | 56 | 8.1% |
+| 8 | Feature Requests & Missing Features | 53 | 7.7% |
+| 9 | Updates & Compatibility | 46 | 6.6% |
+| 10 | Customer Support & Help | 33 | 4.8% |
 
 ---
 
 ## Critical Pain Points
 
-- **App Reliability & Stability**: 75% negative sentiment (52 mentions)
+- **App Reliability & Stability**: 70% negative sentiment (56 mentions)
 
 ---
 

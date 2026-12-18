@@ -1,435 +1,435 @@
 {
-  "generated_at": "2026-12-12T08:01:44.048359",
-  "total_reviews": 1482,
+  "generated_at": "2026-12-18T20:22:11.231780",
+  "total_reviews": 1498,
   "sentiment_summary": {
-    "negative": 262,
-    "neutral": 948,
-    "positive": 272
+    "positive": 312,
+    "neutral": 904,
+    "negative": 282
   },
   "rating_distribution": {
-    "1": 718,
-    "4": 62,
-    "5": 526,
-    "3": 58,
-    "2": 118
+    "5": 552,
+    "1": 728,
+    "2": 101,
+    "3": 53,
+    "4": 64
   },
   "categories": {
     "mobile_experience": {
       "name": "Mobile App Experience",
-      "mention_count": 653,
+      "mention_count": 667,
       "sentiment": {
-        "positive": 141,
-        "negative": 146,
-        "neutral": 366
+        "positive": 167,
+        "negative": 151,
+        "neutral": 349
       },
       "pm_focus": "App usability, user satisfaction",
       "sample_reviews": [
         {
-          "rating": 1,
-          "title": "HP DeskJet 2923 terrible",
-          "snippet": "I now understand why it was so inexpensive: the printer has difficulty feeding the paper. I am unable to print anything because the rollers are not pi",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 1,
-          "title": "Printer disconnects and apps says print job sent",
-          "snippet": "Scan fails halfway but works fine after app restart\nPrint says sent to printer but printer intermittently skips prints",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 4,
-          "title": "Bien pero tengo una sugerencia",
-          "snippet": "La app está bastante bien pero por favor poned la opción de imprimir en doble cara cuando imprimes desde el móvil con esta app sería muy útil.\nGracias",
-          "sentiment": "neutral"
-        },
-        {
           "rating": 5,
-          "title": "Great Application",
-          "snippet": "Having this app on my iPhone and Mac has helped me a lot in school and work. What I like the most that I’m able to send fax through phone or computer.",
+          "title": "Rating",
+          "snippet": "Very good app. Makes use of HP stuff much more easier",
           "sentiment": "positive"
         },
         {
           "rating": 1,
-          "title": "HO print app sucks",
-          "snippet": "App still is clunky and only works at times or with certain items.  Example I just tried to scan and then send via email a scanned document. Well stil",
+          "title": "Horrible app horrible product.",
+          "snippet": "Brand new out the box setup failing, I have WiFi and a new iPhone, no reason it should have trouble, constant issues just getting started, have had to",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "Can only print from my phone",
+          "snippet": "So hard to find in wifi even when it says it’s on. The pin it prints out doesn’t work. I have to use the app, which takes a long time, means i have to",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 5,
+          "title": "Super",
+          "snippet": "Application parfaite",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 5,
+          "title": "New updated HP app",
+          "snippet": "Just connected my new HP updated app today and seems to be OK. A little different but I know I’ll enjoy getting used to it.",
           "sentiment": "neutral"
         }
       ]
     },
     "printing": {
       "name": "Print Quality & Functionality",
-      "mention_count": 517,
+      "mention_count": 558,
       "sentiment": {
-        "positive": 117,
-        "negative": 167,
-        "neutral": 233
+        "positive": 143,
+        "negative": 183,
+        "neutral": 232
       },
       "pm_focus": "Core value proposition, print reliability",
       "sample_reviews": [
         {
           "rating": 1,
-          "title": "HP DeskJet 2923 terrible",
-          "snippet": "I now understand why it was so inexpensive: the printer has difficulty feeding the paper. I am unable to print anything because the rollers are not pi",
+          "title": "Worst printer ever",
+          "snippet": "Air print doesn’t work. Multiple printer heads broke. Constant paper jams. I can’t get a single document to print anymore. Never buy an HP product",
           "sentiment": "negative"
         },
         {
           "rating": 1,
-          "title": "Printer disconnects and apps says print job sent",
-          "snippet": "Scan fails halfway but works fine after app restart\nPrint says sent to printer but printer intermittently skips prints",
+          "title": "Printer",
+          "snippet": "Will not print manually or connect to computer",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "Horrible app horrible product.",
+          "snippet": "Brand new out the box setup failing, I have WiFi and a new iPhone, no reason it should have trouble, constant issues just getting started, have had to",
           "sentiment": "negative"
         },
         {
           "rating": 1,
-          "title": "Takes forever to get the printer set up",
-          "snippet": "Got the hp Deskjet 2900, took 45 mins to get the printer set up and still it does not print the job. Sorry! It shd be plug and print out if the box.",
+          "title": "Can only print from my phone",
+          "snippet": "So hard to find in wifi even when it says it’s on. The pin it prints out doesn’t work. I have to use the app, which takes a long time, means i have to",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
-          "title": "HO print app sucks",
-          "snippet": "App still is clunky and only works at times or with certain items.  Example I just tried to scan and then send via email a scanned document. Well stil",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 3,
-          "title": "Old",
-          "snippet": "Would rather have my old printer with scan button than having to use an app on my phone.",
-          "sentiment": "neutral"
+          "title": "Terrible Printer",
+          "snippet": "It rarely get the communication from my phone, laptop, or PC to print my file. Sometimes is does sometimes it doesn’t. Very odd piece of equipment",
+          "sentiment": "negative"
         }
       ]
     },
     "uncategorized": {
       "name": "uncategorized",
-      "mention_count": 425,
+      "mention_count": 416,
       "sentiment": {
-        "positive": 61,
-        "negative": 17,
-        "neutral": 347
+        "positive": 71,
+        "negative": 24,
+        "neutral": 321
       },
       "pm_focus": "",
       "sample_reviews": [
         {
           "rating": 5,
-          "title": "Top gamma stampante.",
-          "snippet": "L’hp credo che per qualità di stampa e funzionalità sia la migliore in assoluto.",
+          "title": "Très facile utilisation",
+          "snippet": "Très très bien",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 5,
+          "title": "Wonderful",
+          "snippet": "Wonderful",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 5,
+          "title": "Hp",
+          "snippet": "Nothing but the best",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 5,
+          "title": "Agradecido",
+          "snippet": "Excelente",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
-          "title": "Complicatissimo stampare un foglio",
-          "snippet": "Maledetti tutti voi siete riusciti a rendere un inferno una cosa così semplice come stampare un foglio",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 2,
-          "title": "Mal",
-          "snippet": "Se desincroniza y tarda mucho siempre",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 5,
-          "title": "Reseña",
-          "snippet": "La aplicación es muy buena, las cosas se imprimen muy bien.",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 5,
-          "title": "Sehr super Gerät",
-          "snippet": "Fünf Sterne verdient",
-          "sentiment": "neutral"
+          "title": "Review",
+          "snippet": "Trash count your days up",
+          "sentiment": "negative"
         }
       ]
     },
     "value": {
       "name": "Value & Pricing",
-      "mention_count": 265,
+      "mention_count": 289,
       "sentiment": {
-        "positive": 40,
-        "negative": 73,
-        "neutral": 152
+        "positive": 57,
+        "negative": 86,
+        "neutral": 146
       },
       "pm_focus": "Monetization, value perception",
       "sample_reviews": [
         {
           "rating": 1,
-          "title": "HP DeskJet 2923 terrible",
-          "snippet": "I now understand why it was so inexpensive: the printer has difficulty feeding the paper. I am unable to print anything because the rollers are not pi",
+          "title": "Lento",
+          "snippet": "Es muy lento el proceso y aparte se confunde mucho y para de la nada",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "Worst printer ever",
+          "snippet": "Air print doesn’t work. Multiple printer heads broke. Constant paper jams. I can’t get a single document to print anymore. Never buy an HP product",
           "sentiment": "negative"
         },
         {
           "rating": 1,
-          "title": "Die App bringt leider gar nichts!",
-          "snippet": "Mein Drucker hat Probleme und keines der Probleme die er hat wird dort aufgeführt und menschliche Hilfe ist auch schwierig bis gar nicht zu bekommen. ",
-          "sentiment": "neutral"
+          "title": "Horrible app horrible product.",
+          "snippet": "Brand new out the box setup failing, I have WiFi and a new iPhone, no reason it should have trouble, constant issues just getting started, have had to",
+          "sentiment": "negative"
         },
         {
           "rating": 1,
-          "title": "Printer",
-          "snippet": "The HP app and printer SUCK! If it runs out of ink in the middle of printing? Good luck trying to continue printing. I regret buying a HP is much!",
-          "sentiment": "positive"
+          "title": "Poor product",
+          "snippet": "Connectivity is terrible. not a reliable",
+          "sentiment": "negative"
         },
         {
           "rating": 1,
-          "title": "Mai più",
-          "snippet": "Ogni aggiornamento produce problemi. Ormai non riesco a stampare né da smartphone, né da pc Windows. Unico modo, stampare da pc Linux con il suo drive",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "Dont buy hp printers",
-          "snippet": "If your buying a printer i do not recommend buying a hp its a scam if you bought one, return and try another brand, you are required to have a subscri",
+          "title": "Not user friendly",
+          "snippet": "I am not able to print pdf from laptop, every-time I have to use my phone to print PDF. No option for printing both side of pages. From phone also it ",
           "sentiment": "neutral"
         }
       ]
     },
     "connectivity": {
       "name": "Connectivity & Setup",
-      "mention_count": 195,
+      "mention_count": 220,
       "sentiment": {
-        "positive": 30,
-        "negative": 69,
-        "neutral": 96
+        "positive": 38,
+        "negative": 73,
+        "neutral": 109
       },
       "pm_focus": "First-time user experience, connectivity reliability",
       "sample_reviews": [
         {
           "rating": 1,
-          "title": "Printer disconnects and apps says print job sent",
-          "snippet": "Scan fails halfway but works fine after app restart\nPrint says sent to printer but printer intermittently skips prints",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 4,
-          "title": "Good",
-          "snippet": "Sometimes the printer looses connection it happens a lot",
-          "sentiment": "positive"
-        },
-        {
-          "rating": 1,
-          "title": "L’enfer",
-          "snippet": "Cela ne se connecte pas cela mange 10 feuilles pour imprimer une page d’informations quelle horreur",
+          "title": "Постоянные проблемы с печатью.",
+          "snippet": "Принтер не видит документ , не подключается к WI-FI, приложение тупит.",
           "sentiment": "neutral"
         },
         {
           "rating": 1,
-          "title": "Constantly loses connection",
-          "snippet": "When it works, it works. But it constantly loses connection to Wi-Fi and it is almost impossible to reconnect. It is a real pain in the neck. It’s als",
-          "sentiment": "positive"
+          "title": "Printer",
+          "snippet": "Will not print manually or connect to computer",
+          "sentiment": "neutral"
         },
         {
           "rating": 1,
-          "title": "Works fine with your phone, not on your pc",
-          "snippet": "HP app blows. My phone finds my printer online, my laptop app doesn’t. 10/10 would recommend spending your money on a different company that actually ",
+          "title": "Horrible app horrible product.",
+          "snippet": "Brand new out the box setup failing, I have WiFi and a new iPhone, no reason it should have trouble, constant issues just getting started, have had to",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "Poor product",
+          "snippet": "Connectivity is terrible. not a reliable",
+          "sentiment": "negative"
+        },
+        {
+          "rating": 1,
+          "title": "Can only print from my phone",
+          "snippet": "So hard to find in wifi even when it says it’s on. The pin it prints out doesn’t work. I have to use the app, which takes a long time, means i have to",
           "sentiment": "neutral"
         }
       ]
     },
     "scanning": {
       "name": "Scanning Features",
-      "mention_count": 192,
+      "mention_count": 215,
       "sentiment": {
-        "positive": 45,
-        "negative": 35,
-        "neutral": 112
+        "positive": 66,
+        "negative": 39,
+        "neutral": 110
       },
       "pm_focus": "Secondary feature adoption, scan workflow",
       "sample_reviews": [
         {
           "rating": 1,
-          "title": "Printer disconnects and apps says print job sent",
-          "snippet": "Scan fails halfway but works fine after app restart\nPrint says sent to printer but printer intermittently skips prints",
+          "title": "Worst printer ever",
+          "snippet": "Air print doesn’t work. Multiple printer heads broke. Constant paper jams. I can’t get a single document to print anymore. Never buy an HP product",
           "sentiment": "negative"
         },
         {
           "rating": 1,
-          "title": "HO print app sucks",
-          "snippet": "App still is clunky and only works at times or with certain items.  Example I just tried to scan and then send via email a scanned document. Well stil",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 3,
-          "title": "Old",
-          "snippet": "Would rather have my old printer with scan button than having to use an app on my phone.",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 2,
-          "title": "Okay",
-          "snippet": "The app is convenient for scanning and printing document, but I do not appreciate going through hoops just to see my print history and how many pages ",
-          "sentiment": "neutral"
+          "title": "Horrible app horrible product.",
+          "snippet": "Brand new out the box setup failing, I have WiFi and a new iPhone, no reason it should have trouble, constant issues just getting started, have had to",
+          "sentiment": "negative"
         },
         {
           "rating": 5,
-          "title": "Scanner",
-          "snippet": "Excelente scan sólo que no permite escanear tickets de compra amplios o largos. Debes hacerlo en partes.",
-          "sentiment": "neutral"
+          "title": "iPhone Scanning",
+          "snippet": "Fantastically quick and easy",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 1,
+          "title": "Problème de connexion",
+          "snippet": "L’imprimante n’arrive pas à se connecter au réseau en impression directe, je suis obligée d’enregistrer le document dans mes fichiers et de passer par",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 5,
+          "title": "Easy to use, quick to learn!",
+          "snippet": "Wow! I’m not tech saavy and downloaded the app, scanned my doc, and emailed it as a PDF all in the last 5 minutes!! So much easier than I ever imagine",
+          "sentiment": "positive"
         }
       ]
     },
     "features": {
       "name": "Feature Requests & Missing Features",
-      "mention_count": 162,
+      "mention_count": 166,
       "sentiment": {
-        "positive": 39,
-        "negative": 45,
-        "neutral": 78
+        "positive": 44,
+        "negative": 54,
+        "neutral": 68
       },
       "pm_focus": "Product roadmap, feature prioritization",
       "sample_reviews": [
         {
           "rating": 1,
-          "title": "HP DeskJet 2923 terrible",
-          "snippet": "I now understand why it was so inexpensive: the printer has difficulty feeding the paper. I am unable to print anything because the rollers are not pi",
+          "title": "Horrible app horrible product.",
+          "snippet": "Brand new out the box setup failing, I have WiFi and a new iPhone, no reason it should have trouble, constant issues just getting started, have had to",
           "sentiment": "negative"
         },
         {
           "rating": 2,
-          "title": "Okay",
-          "snippet": "The app is convenient for scanning and printing document, but I do not appreciate going through hoops just to see my print history and how many pages ",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "Constantly loses connection",
-          "snippet": "When it works, it works. But it constantly loses connection to Wi-Fi and it is almost impossible to reconnect. It is a real pain in the neck. It’s als",
+          "title": "Printer can be a pain",
+          "snippet": "Prints good but it’s always a pain to get the printer to print, either print needs an update or offline.",
           "sentiment": "positive"
         },
         {
           "rating": 5,
-          "title": "HP Forever",
-          "snippet": "Scan and print whatever and whenever I want",
-          "sentiment": "negative"
+          "title": "Easy life",
+          "snippet": "My everyday administrative needs made easy!!!",
+          "sentiment": "positive"
         },
         {
           "rating": 1,
-          "title": "Forced to download app just to use printer",
-          "snippet": "I used to be able to print directly from my phone. Now I need to download the app",
+          "title": "Not user friendly",
+          "snippet": "I am not able to print pdf from laptop, every-time I have to use my phone to print PDF. No option for printing both side of pages. From phone also it ",
           "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "Doesn’t print",
+          "snippet": "Brand new printer, it takes more than 10 times to get it to print one easy paper & when it finally wants to print you have to help guide the paper thr",
+          "sentiment": "positive"
         }
       ]
     },
     "reliability": {
       "name": "App Reliability & Stability",
-      "mention_count": 135,
+      "mention_count": 127,
       "sentiment": {
-        "positive": 3,
-        "negative": 97,
-        "neutral": 35
+        "positive": 6,
+        "negative": 89,
+        "neutral": 32
       },
       "pm_focus": "Technical debt, app stability metrics",
       "sample_reviews": [
         {
           "rating": 1,
-          "title": "Printer disconnects and apps says print job sent",
-          "snippet": "Scan fails halfway but works fine after app restart\nPrint says sent to printer but printer intermittently skips prints",
+          "title": "Horrible app horrible product.",
+          "snippet": "Brand new out the box setup failing, I have WiFi and a new iPhone, no reason it should have trouble, constant issues just getting started, have had to",
           "sentiment": "negative"
         },
         {
           "rating": 1,
-          "title": "Not working",
-          "snippet": "It’s not working efficiently",
+          "title": "Very slow",
+          "snippet": "Bad",
           "sentiment": "negative"
         },
         {
           "rating": 1,
-          "title": "Slow in printing",
-          "snippet": "The printer is slow in printing.",
-          "sentiment": "negative"
-        },
-        {
-          "rating": 2,
-          "title": "App Works Poorly on Windows 11 Computer",
-          "snippet": "I had an app that worked great then you guys pushed out a new update that is slow and takes multiple trys to load. What ever you did just undo it !!!",
+          "title": "Useles printer",
+          "snippet": "Half the time it doesn't connect to the Internet it prints extremely slow if it prints at all",
           "sentiment": "negative"
         },
         {
           "rating": 1,
-          "title": "Trash",
-          "snippet": "This printer in trash. It’s brand new and it’s not working and the store isn’t able to do a return",
+          "title": "Unable to register the printer to your account",
+          "snippet": "Error code UA_200_OWSVD00001 totally locks you out.  Retired all HP recommendations.  Nothing works.",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "Hp deskjet 2952",
+          "snippet": "This is by far one of the worst Wi-Fi printers I’ve ever used in my entire life. I have to unplug it and plug it back in every single time I want to p",
           "sentiment": "negative"
         }
       ]
     },
     "updates": {
       "name": "Updates & Compatibility",
-      "mention_count": 113,
+      "mention_count": 116,
       "sentiment": {
-        "positive": 12,
-        "negative": 32,
-        "neutral": 69
+        "positive": 17,
+        "negative": 35,
+        "neutral": 64
       },
       "pm_focus": "Release management, OS compatibility",
       "sample_reviews": [
         {
+          "rating": 1,
+          "title": "Horrible app horrible product.",
+          "snippet": "Brand new out the box setup failing, I have WiFi and a new iPhone, no reason it should have trouble, constant issues just getting started, have had to",
+          "sentiment": "negative"
+        },
+        {
           "rating": 5,
-          "title": "Great Application",
-          "snippet": "Having this app on my iPhone and Mac has helped me a lot in school and work. What I like the most that I’m able to send fax through phone or computer.",
+          "title": "New updated HP app",
+          "snippet": "Just connected my new HP updated app today and seems to be OK. A little different but I know I’ll enjoy getting used to it.",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 2,
+          "title": "Printer can be a pain",
+          "snippet": "Prints good but it’s always a pain to get the printer to print, either print needs an update or offline.",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 5,
+          "title": "iPhone Scanning",
+          "snippet": "Fantastically quick and easy",
           "sentiment": "positive"
         },
         {
           "rating": 1,
-          "title": "Pessimo aggiornamento",
-          "snippet": "Non capisco perché peggiorare una app che funzionava. \n1. App lentissima\n2. Non trova la stampante (HP ovviamente)\n3. Inserisco l’indirizzo IP e dopo ",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 5,
-          "title": "Scanner",
-          "snippet": "Excelente scan sólo que no permite escanear tickets de compra amplios o largos. Debes hacerlo en partes.",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 5,
-          "title": "Stampante HP Laserget M140w",
-          "snippet": "Ottimo supporto tecnico, veloce e versatile; installazione guidata semplice.",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "iPhone rarely connects",
-          "snippet": "Every time ewe go to print from iPhone “air printer not found” unplug printer plug back in HP smart tank 6001 found .  FRUSTRATING",
+          "title": "Bad update",
+          "snippet": "I used to scan OCR type documents and with the new app update they remove that option",
           "sentiment": "negative"
         }
       ]
     },
     "support": {
       "name": "Customer Support & Help",
-      "mention_count": 112,
+      "mention_count": 105,
       "sentiment": {
-        "positive": 23,
-        "negative": 39,
-        "neutral": 50
+        "positive": 31,
+        "negative": 37,
+        "neutral": 37
       },
       "pm_focus": "Support deflection, self-service success",
       "sample_reviews": [
         {
-          "rating": 5,
-          "title": "Great Application",
-          "snippet": "Having this app on my iPhone and Mac has helped me a lot in school and work. What I like the most that I’m able to send fax through phone or computer.",
-          "sentiment": "positive"
-        },
-        {
           "rating": 1,
-          "title": "Not helpful, pathetic experience",
-          "snippet": "Always having trouble to do prints using this app, it’s showing as print successful but not printed in the printer",
+          "title": "Printer",
+          "snippet": "Will not print manually or connect to computer",
           "sentiment": "neutral"
         },
         {
           "rating": 5,
-          "title": "Stampante HP Laserget M140w",
-          "snippet": "Ottimo supporto tecnico, veloce e versatile; installazione guidata semplice.",
-          "sentiment": "neutral"
-        },
-        {
-          "rating": 1,
-          "title": "Don’t like",
-          "snippet": "Yes, I miss the good old days when I could fix something myself. The customer service is so lacking that it takes forever to get somebody on the phone",
+          "title": "iPhone Scanning",
+          "snippet": "Fantastically quick and easy",
           "sentiment": "positive"
         },
         {
           "rating": 1,
-          "title": "New internet service",
-          "snippet": "Please help me",
+          "title": "Doesn’t print",
+          "snippet": "Brand new printer, it takes more than 10 times to get it to print one easy paper & when it finally wants to print you have to help guide the paper thr",
+          "sentiment": "positive"
+        },
+        {
+          "rating": 1,
+          "title": "Customer Service",
+          "snippet": "Call to receive information about my Instant ink subscription and the representative cancel my subscription without my authorization or approval. Due ",
+          "sentiment": "neutral"
+        },
+        {
+          "rating": 1,
+          "title": "Nightmare",
+          "snippet": "It’s been an absolute nightmare printing through WiFi. It takes an absurd time trouble shooting and customer service is impossible to get through to a",
           "sentiment": "neutral"
         }
       ]
